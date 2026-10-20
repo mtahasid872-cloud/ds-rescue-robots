@@ -1,0 +1,12 @@
+build/
+*.o
+*.out
+*.exe
+/sim
+/sim_asan
+*.dSYM/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+output/tmp/
