@@ -34,6 +34,28 @@ struct Robot {
     long long batteryWork;      // battery used for working
     long long batteryRecharged;
 
+    Robot() {
+        id = 0;
+        startId = 0;
+        capability = "";
+        maxBattery = 0;
+        line = 0;
+        location = -1;
+        battery = 0;
+        state = "available";
+        request = -1;
+        route = nullptr;
+        routeLength = 0;
+        routePosition = 0;
+        roadProgress = 0;
+        targetStation = -1;
+        noStationLogged = false;
+        tasksCompleted = 0;
+        distance = 0;
+        batteryTravel = 0;
+        batteryWork = 0;
+        batteryRecharged = 0;
+    }
 
 };
 
