@@ -42,7 +42,7 @@ struct Robot {
         line = 0;
         location = -1;
         battery = 0;
-        state = "available";
+        state = "AVAILABLE";
         request = -1;
         route = nullptr;
         routeLength = 0;
