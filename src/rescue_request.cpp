@@ -101,7 +101,6 @@ int RequestHeap::removeTop() {
     return top;
 }
 
-// After SET_URGENCY a request may be in the wrong place
 void RequestHeap::rebuild() {
     for (int i = size / 2 - 1; i >= 0; i--) {
         siftDown(i);
