@@ -1,9 +1,4 @@
-//   Rescue Request Manager
-// dynamically allocated request records
-// PRIORITY QUEUE of pending requests
-
-#ifndef RESCUE_REQUEST_H
-#define RESCUE_REQUEST_H
+#pragma once
 
 #include <string>
 using namespace std;
@@ -12,22 +7,18 @@ struct Request {
     int id;
     int reportTime;
     int locationId;
-    string category;        // MEDICAL, FIRE, SUPPLY or SEARCH
+    string category;        
     int urgency;
     int duration;
     int line;
-
-
-    int location;           // position in the locations array
-    string state;           // NOT_REPORTED, PENDING, ASSIGNED, IN_PROGRESS, COMPLETED, FAILED
-    int robot;              // position of its robot
-    int workDone;           // work steps finished so far
-
-
+    int location;           
+    string state;           
+    int robot;            
+    int workDone;          
     int reassignments;
-    int assignTime;         // first time it was assigned
-    int completeTime;       // -1 if not completed
-    int completedBy;        // robot ID
+    int assignTime;         
+    int completeTime;       
+    int completedBy;        
 
     Request() {
         id = 0;
@@ -56,15 +47,15 @@ public:
     RequestManager();
     ~RequestManager();
 
-    int find(int id);       // position in the array
+    int find(int id);      
 };
 
 
 class RequestHeap {
 public:
-    int* data;              // data[i] = position of a request in the requests array
+    int* data;              
     int size;
-    Request* requests;      // the array the positions point into
+    Request* requests;      
 
     RequestHeap();
     ~RequestHeap();
@@ -85,5 +76,3 @@ public:
     int removeTop();
     void rebuild();
 };
-
-#endif
