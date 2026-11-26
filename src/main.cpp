@@ -24,7 +24,7 @@ int main() {
     cout << "AI RESCUE ROBOTS" << endl;
 
     string scenarioFile = askFileName("Scenario file", "data/scenario_provided.txt");
-    string recordFile = askFileName("Record file", "simulation_record.txt");
+    string recordFile = askFileName("Record file", "output/simulation_record.txt");
     cout << endl;
     cout << "Loading scenario file: " << scenarioFile << endl;
 
