@@ -1,0 +1,1121 @@
+AI Rescue Robots Record
+Scenario file: data/scenario_provided.txt
+Name: minimum_working_1
+Loaded: 56 locations, 117 connections (7 blocked), 12 robots, 60 requests, 20 events, max_steps 250
+Warnings while loading: 0
+
+PARAMETERS
+  max_steps 250, speed 1, battery_per_cost_unit 1, battery_per_work_step 2, recharge_per_step 5
+
+LOCATIONS (56)
+  1 Junction_1 JUNCTION
+  2 Supply_Depot_1 DEPOT
+  3 Building_1 BUILDING
+  4 Junction_2 JUNCTION
+  5 Junction_3 JUNCTION
+  6 Charging_Station_1 CHARGING
+  7 Building_2 BUILDING
+  8 Building_3 BUILDING
+  9 Junction_4 JUNCTION
+  10 Junction_5 JUNCTION
+  11 Building_4 BUILDING
+  12 Junction_6 JUNCTION
+  13 Hospital_1 HOSPITAL
+  14 Building_5 BUILDING
+  15 Building_6 BUILDING
+  16 Charging_Station_2 CHARGING
+  17 Building_7 BUILDING
+  18 Building_8 BUILDING
+  19 Charging_Station_3 CHARGING
+  20 Junction_7 JUNCTION
+  21 Junction_8 JUNCTION
+  22 Building_9 BUILDING
+  23 Building_10 BUILDING
+  24 Building_11 BUILDING
+  25 Junction_9 JUNCTION
+  26 Junction_10 JUNCTION
+  27 Junction_11 JUNCTION
+  28 Building_12 BUILDING
+  29 Hospital_2 HOSPITAL
+  30 Building_13 BUILDING
+  31 Building_14 BUILDING
+  32 Command_Center COMMAND
+  33 Building_15 BUILDING
+  34 Charging_Station_4 CHARGING
+  35 Junction_12 JUNCTION
+  36 Charging_Station_5 CHARGING
+  37 Junction_13 JUNCTION
+  38 Supply_Depot_2 DEPOT
+  39 Junction_14 JUNCTION
+  40 Building_16 BUILDING
+  41 Junction_15 JUNCTION
+  42 Junction_16 JUNCTION
+  43 Junction_17 JUNCTION
+  44 Building_17 BUILDING
+  45 Building_18 BUILDING
+  46 Charging_Station_6 CHARGING
+  47 Junction_18 JUNCTION
+  48 Hospital_3 HOSPITAL
+  49 Junction_19 JUNCTION
+  50 Building_19 BUILDING
+  51 Charging_Station_7 CHARGING
+  52 Building_20 BUILDING
+  53 Junction_20 JUNCTION
+  54 Building_21 BUILDING
+  55 Building_22 BUILDING
+  56 Supply_Depot_3 DEPOT
+
+CONNECTIONS (117)
+  1: 1 <-> 2, cost 8, OPEN
+  2: 1 <-> 8, cost 9, OPEN
+  3: 2 <-> 3, cost 8, OPEN
+  4: 2 <-> 9, cost 6, OPEN
+  5: 3 <-> 4, cost 4, OPEN
+  6: 3 <-> 10, cost 5, OPEN
+  7: 4 <-> 5, cost 8, OPEN
+  8: 4 <-> 11, cost 8, OPEN
+  9: 5 <-> 6, cost 9, OPEN
+  10: 5 <-> 12, cost 8, OPEN
+  11: 6 <-> 7, cost 7, BLOCKED
+  12: 6 <-> 13, cost 9, OPEN
+  13: 7 <-> 14, cost 1, BLOCKED
+  14: 8 <-> 9, cost 5, OPEN
+  15: 8 <-> 15, cost 6, OPEN
+  16: 9 <-> 10, cost 8, BLOCKED
+  17: 9 <-> 16, cost 2, OPEN
+  18: 10 <-> 11, cost 8, OPEN
+  19: 10 <-> 17, cost 9, OPEN
+  20: 11 <-> 12, cost 5, OPEN
+  21: 11 <-> 18, cost 8, OPEN
+  22: 12 <-> 13, cost 3, OPEN
+  23: 12 <-> 19, cost 7, OPEN
+  24: 13 <-> 14, cost 8, OPEN
+  25: 13 <-> 20, cost 2, OPEN
+  26: 14 <-> 21, cost 5, OPEN
+  27: 15 <-> 16, cost 8, BLOCKED
+  28: 15 <-> 22, cost 6, OPEN
+  29: 16 <-> 17, cost 2, OPEN
+  30: 16 <-> 23, cost 4, OPEN
+  31: 17 <-> 18, cost 7, BLOCKED
+  32: 17 <-> 24, cost 3, OPEN
+  33: 18 <-> 19, cost 8, OPEN
+  34: 18 <-> 25, cost 1, OPEN
+  35: 19 <-> 20, cost 2, OPEN
+  36: 19 <-> 26, cost 1, OPEN
+  37: 20 <-> 21, cost 8, OPEN
+  38: 20 <-> 27, cost 9, OPEN
+  39: 21 <-> 28, cost 2, OPEN
+  40: 22 <-> 23, cost 4, OPEN
+  41: 22 <-> 29, cost 4, OPEN
+  42: 23 <-> 24, cost 2, OPEN
+  43: 23 <-> 30, cost 1, OPEN
+  44: 24 <-> 25, cost 9, OPEN
+  45: 24 <-> 31, cost 5, OPEN
+  46: 25 <-> 26, cost 6, OPEN
+  47: 25 <-> 32, cost 3, OPEN
+  48: 26 <-> 27, cost 1, OPEN
+  49: 26 <-> 33, cost 6, OPEN
+  50: 27 <-> 28, cost 8, OPEN
+  51: 27 <-> 34, cost 3, OPEN
+  52: 28 <-> 35, cost 9, OPEN
+  53: 29 <-> 30, cost 4, OPEN
+  54: 29 <-> 36, cost 8, OPEN
+  55: 30 <-> 31, cost 3, OPEN
+  56: 30 <-> 37, cost 9, OPEN
+  57: 31 <-> 32, cost 5, OPEN
+  58: 31 <-> 38, cost 2, OPEN
+  59: 32 <-> 33, cost 7, OPEN
+  60: 32 <-> 39, cost 3, OPEN
+  61: 33 <-> 34, cost 3, OPEN
+  62: 33 <-> 40, cost 5, OPEN
+  63: 34 <-> 35, cost 9, OPEN
+  64: 34 <-> 41, cost 7, OPEN
+  65: 35 <-> 42, cost 7, OPEN
+  66: 36 <-> 37, cost 3, OPEN
+  67: 36 <-> 43, cost 9, OPEN
+  68: 37 <-> 38, cost 4, OPEN
+  69: 37 <-> 44, cost 7, OPEN
+  70: 38 <-> 39, cost 1, OPEN
+  71: 38 <-> 45, cost 2, OPEN
+  72: 39 <-> 40, cost 7, OPEN
+  73: 39 <-> 46, cost 2, OPEN
+  74: 40 <-> 41, cost 1, OPEN
+  75: 40 <-> 47, cost 6, OPEN
+  76: 41 <-> 42, cost 6, OPEN
+  77: 41 <-> 48, cost 1, OPEN
+  78: 42 <-> 49, cost 1, OPEN
+  79: 43 <-> 44, cost 9, OPEN
+  80: 43 <-> 50, cost 8, OPEN
+  81: 44 <-> 45, cost 6, BLOCKED
+  82: 44 <-> 51, cost 5, OPEN
+  83: 45 <-> 46, cost 8, OPEN
+  84: 45 <-> 52, cost 6, OPEN
+  85: 46 <-> 47, cost 2, OPEN
+  86: 46 <-> 53, cost 8, OPEN
+  87: 47 <-> 48, cost 8, OPEN
+  88: 47 <-> 54, cost 3, OPEN
+  89: 48 <-> 49, cost 3, OPEN
+  90: 48 <-> 55, cost 9, OPEN
+  91: 49 <-> 56, cost 4, OPEN
+  92: 50 <-> 51, cost 7, OPEN
+  93: 51 <-> 52, cost 6, OPEN
+  94: 52 <-> 53, cost 8, OPEN
+  95: 53 <-> 54, cost 4, OPEN
+  96: 54 <-> 55, cost 2, OPEN
+  97: 55 <-> 56, cost 9, OPEN
+  98: 42 <-> 48, cost 7, OPEN
+  99: 16 <-> 22, cost 1, OPEN
+  100: 17 <-> 25, cost 4, OPEN
+  101: 5 <-> 11, cost 3, OPEN
+  102: 33 <-> 39, cost 1, OPEN
+  103: 27 <-> 33, cost 9, OPEN
+  104: 48 <-> 54, cost 1, OPEN
+  105: 26 <-> 34, cost 8, OPEN
+  106: 5 <-> 13, cost 4, OPEN
+  107: 9 <-> 15, cost 8, OPEN
+  108: 34 <-> 42, cost 1, OPEN
+  109: 32 <-> 40, cost 3, OPEN
+  110: 24 <-> 30, cost 9, OPEN
+  111: 7 <-> 13, cost 4, BLOCKED
+  112: 40 <-> 46, cost 9, OPEN
+  113: 32 <-> 38, cost 3, OPEN
+  114: 39 <-> 45, cost 3, OPEN
+  115: 41 <-> 47, cost 3, OPEN
+  116: 46 <-> 54, cost 7, OPEN
+  117: 14 <-> 20, cost 5, OPEN
+
+ROBOTS (12)
+  1: start 13, MEDICAL, battery 100/100
+  2: start 29, MEDICAL, battery 100/100
+  3: start 48, MEDICAL, battery 80/100
+  4: start 32, FIRE, battery 120/120
+  5: start 16, FIRE, battery 120/120
+  6: start 2, SUPPLY, battery 120/150
+  7: start 38, SUPPLY, battery 150/150
+  8: start 36, SEARCH, battery 90/90
+  9: start 32, SEARCH, battery 72/90
+  10: start 51, GENERAL, battery 110/110
+  11: start 56, GENERAL, battery 110/110
+  12: start 19, GENERAL, battery 88/110
+
+REQUESTS (60)
+  1: t=0, location 17, MEDICAL, urgency 1, duration 4
+  2: t=0, location 31, SEARCH, urgency 5, duration 7
+  3: t=0, location 23, SUPPLY, urgency 2, duration 7
+  4: t=2, location 10, SEARCH, urgency 1, duration 6
+  5: t=3, location 20, FIRE, urgency 5, duration 4
+  6: t=5, location 50, SUPPLY, urgency 1, duration 5
+  7: t=5, location 33, SEARCH, urgency 5, duration 6
+  8: t=10, location 15, SUPPLY, urgency 5, duration 2
+  9: t=10, location 7, MEDICAL, urgency 1, duration 3
+  10: t=10, location 33, MEDICAL, urgency 3, duration 6
+  11: t=12, location 23, SUPPLY, urgency 3, duration 2
+  12: t=12, location 52, SUPPLY, urgency 2, duration 3
+  13: t=12, location 25, MEDICAL, urgency 3, duration 6
+  14: t=15, location 25, FIRE, urgency 3, duration 3
+  15: t=15, location 33, MEDICAL, urgency 2, duration 7
+  16: t=23, location 55, FIRE, urgency 1, duration 8
+  17: t=39, location 53, FIRE, urgency 4, duration 5
+  18: t=40, location 30, MEDICAL, urgency 5, duration 3
+  19: t=41, location 45, MEDICAL, urgency 1, duration 3
+  20: t=46, location 27, FIRE, urgency 5, duration 3
+  21: t=49, location 15, SUPPLY, urgency 1, duration 2
+  22: t=52, location 44, FIRE, urgency 1, duration 8
+  23: t=57, location 31, SUPPLY, urgency 1, duration 4
+  24: t=60, location 26, FIRE, urgency 2, duration 6
+  25: t=63, location 14, SUPPLY, urgency 5, duration 6
+  26: t=68, location 22, FIRE, urgency 2, duration 2
+  27: t=71, location 27, MEDICAL, urgency 4, duration 2
+  28: t=80, location 8, MEDICAL, urgency 4, duration 4
+  29: t=82, location 54, SEARCH, urgency 3, duration 7
+  30: t=88, location 11, MEDICAL, urgency 3, duration 5
+  31: t=88, location 43, MEDICAL, urgency 1, duration 6
+  32: t=91, location 45, SEARCH, urgency 2, duration 8
+  33: t=92, location 30, FIRE, urgency 4, duration 6
+  34: t=93, location 30, SUPPLY, urgency 1, duration 2
+  35: t=96, location 9, MEDICAL, urgency 4, duration 8
+  36: t=103, location 26, MEDICAL, urgency 3, duration 8
+  37: t=105, location 21, SEARCH, urgency 2, duration 4
+  38: t=106, location 39, SUPPLY, urgency 5, duration 6
+  39: t=118, location 28, MEDICAL, urgency 3, duration 7
+  40: t=118, location 43, SEARCH, urgency 4, duration 4
+  41: t=121, location 17, MEDICAL, urgency 2, duration 8
+  42: t=122, location 41, SUPPLY, urgency 2, duration 8
+  43: t=125, location 30, MEDICAL, urgency 3, duration 5
+  44: t=131, location 52, SEARCH, urgency 4, duration 3
+  45: t=132, location 14, SUPPLY, urgency 4, duration 7
+  46: t=134, location 50, SEARCH, urgency 2, duration 5
+  47: t=134, location 24, SUPPLY, urgency 3, duration 8
+  48: t=141, location 11, FIRE, urgency 3, duration 4
+  49: t=142, location 40, FIRE, urgency 3, duration 3
+  50: t=144, location 47, MEDICAL, urgency 3, duration 3
+  51: t=149, location 28, MEDICAL, urgency 2, duration 6
+  52: t=152, location 11, SEARCH, urgency 3, duration 4
+  53: t=161, location 50, SEARCH, urgency 4, duration 7
+  54: t=161, location 35, SEARCH, urgency 4, duration 2
+  55: t=161, location 49, SEARCH, urgency 3, duration 7
+  56: t=163, location 37, FIRE, urgency 3, duration 2
+  57: t=164, location 43, SUPPLY, urgency 5, duration 6
+  58: t=164, location 20, MEDICAL, urgency 4, duration 4
+  59: t=167, location 28, MEDICAL, urgency 1, duration 5
+  60: t=169, location 17, SEARCH, urgency 1, duration 4
+
+EVENTS (20, sorted by time; events at the same time keep their file order)
+  t=20 BLOCK 22
+  t=35 BLOCK 3
+  t=45 STATION_DOWN 19
+  t=55 UNBLOCK 22
+  t=60 UNBLOCK 11
+  t=70 BLOCK 28
+  t=75 SET_URGENCY 21 5
+  t=80 ROBOT_OFFLINE 2
+  t=90 UNBLOCK 3
+  t=100 STATION_UP 19
+  t=110 BLOCK 109
+  t=120 ROBOT_ONLINE 2
+  t=125 STATION_DOWN 46
+  t=130 UNBLOCK 28
+  t=140 ROBOT_OFFLINE 7
+  t=150 BLOCK 9
+  t=160 UNBLOCK 109
+  t=175 STATION_UP 46
+  t=190 ROBOT_ONLINE 7
+  t=210 UNBLOCK 9
+
+========== SIMULATION RECORD ==========
+[t=0] REPORTED: request 1 (MEDICAL, urgency 1, 4 work steps) at Building_7(17) -> PENDING
+[t=0] REPORTED: request 2 (SEARCH, urgency 5, 7 work steps) at Building_14(31) -> PENDING
+[t=0] REPORTED: request 3 (SUPPLY, urgency 2, 7 work steps) at Building_10(23) -> PENDING
+[t=0] ASSIGN: request 2 (SEARCH, urgency 5) -> robot 9 (SEARCH, specialist) at Command_Center(32): route cost 5 to Building_14(31), battery needed 19 of 72
+[t=0] ROUTE: robot 9 route: 32-31
+[t=0] ASSIGN: request 3 (SUPPLY, urgency 2) -> robot 7 (SUPPLY, specialist) at Supply_Depot_2(38): route cost 6 to Building_10(23), battery needed 20 of 150
+[t=0] ROUTE: robot 7 route: 38-31-30-23
+[t=0] ASSIGN: request 1 (MEDICAL, urgency 1) -> robot 2 (MEDICAL, specialist) at Hospital_2(29): route cost 7 to Building_7(17), battery needed 15 of 100
+[t=0] ROUTE: robot 2 route: 29-22-16-17
+[t=1] ENTER: robot 2 (TRAVELLING) enters connection 41: Hospital_2(29) -> Building_9(22), cost 4
+[t=1] ENTER: robot 7 (TRAVELLING) enters connection 58: Supply_Depot_2(38) -> Building_14(31), cost 2
+[t=1] ENTER: robot 9 (TRAVELLING) enters connection 57: Command_Center(32) -> Building_14(31), cost 5
+[t=2] REPORTED: request 4 (SEARCH, urgency 1, 6 work steps) at Junction_5(10) -> PENDING
+[t=2] ASSIGN: request 4 (SEARCH, urgency 1) -> robot 8 (SEARCH, specialist) at Charging_Station_5(36): route cost 24 to Junction_5(10), battery needed 36 of 90
+[t=2] ROUTE: robot 8 route: 36-29-22-16-17-10
+[t=3] REPORTED: request 5 (FIRE, urgency 5, 4 work steps) at Junction_7(20) -> PENDING
+[t=3] ENTER: robot 7 (TRAVELLING) enters connection 55: Building_14(31) -> Building_13(30), cost 3
+[t=3] ENTER: robot 8 (TRAVELLING) enters connection 54: Charging_Station_5(36) -> Hospital_2(29), cost 8
+[t=3] ASSIGN: request 5 (FIRE, urgency 5) -> robot 4 (FIRE, specialist) at Command_Center(32): route cost 12 to Junction_7(20), battery needed 20 of 120
+[t=3] ROUTE: robot 4 route: 32-25-26-19-20
+[t=4] ENTER: robot 4 (TRAVELLING) enters connection 47: Command_Center(32) -> Junction_9(25), cost 3
+[t=5] REPORTED: request 6 (SUPPLY, urgency 1, 5 work steps) at Building_19(50) -> PENDING
+[t=5] REPORTED: request 7 (SEARCH, urgency 5, 6 work steps) at Building_15(33) -> PENDING
+[t=5] ENTER: robot 2 (TRAVELLING) enters connection 99: Building_9(22) -> Charging_Station_2(16), cost 1
+[t=5] ARRIVE: robot 9 arrived at Building_14(31); request 2 IN_PROGRESS (7 work steps)
+[t=5] ASSIGN: request 7 (SEARCH, urgency 5) -> robot 12 (GENERAL) at Charging_Station_3(19): route cost 7 to Building_15(33), battery needed 19 of 88
+[t=5] ROUTE: robot 12 route: 19-26-33
+[t=5] ASSIGN: request 6 (SUPPLY, urgency 1) -> robot 6 (SUPPLY, specialist) at Supply_Depot_1(2): route cost 38 to Building_19(50), battery needed 48 of 120
+[t=5] ROUTE: robot 6 route: 2-9-16-22-29-36-43-50
+[t=6] ENTER: robot 2 (TRAVELLING) enters connection 29: Charging_Station_2(16) -> Building_7(17), cost 2
+[t=6] ENTER: robot 6 (TRAVELLING) enters connection 4: Supply_Depot_1(2) -> Junction_4(9), cost 6
+[t=6] ENTER: robot 7 (TRAVELLING) enters connection 43: Building_13(30) -> Building_10(23), cost 1
+[t=6] ARRIVE: robot 7 arrived at Building_10(23); request 3 IN_PROGRESS (7 work steps)
+[t=6] ENTER: robot 12 (TRAVELLING) enters connection 36: Charging_Station_3(19) -> Junction_10(26), cost 1
+[t=7] ARRIVE: robot 2 arrived at Building_7(17); request 1 IN_PROGRESS (4 work steps)
+[t=7] ENTER: robot 4 (TRAVELLING) enters connection 46: Junction_9(25) -> Junction_10(26), cost 6
+[t=7] ENTER: robot 12 (TRAVELLING) enters connection 49: Junction_10(26) -> Building_15(33), cost 6
+[t=10] REPORTED: request 8 (SUPPLY, urgency 5, 2 work steps) at Building_6(15) -> PENDING
+[t=10] REPORTED: request 9 (MEDICAL, urgency 1, 3 work steps) at Building_2(7) -> PENDING
+[t=10] REPORTED: request 10 (MEDICAL, urgency 3, 6 work steps) at Building_15(33) -> PENDING
+[t=10] ASSIGN: request 8 (SUPPLY, urgency 5) -> robot 11 (GENERAL) at Supply_Depot_3(56): route cost 27 to Building_6(15), battery needed 31 of 110
+[t=10] ROUTE: robot 11 route: 56-49-42-34-33-39-38-31-30-23-22-15
+[t=10] ASSIGN: request 10 (MEDICAL, urgency 3) -> robot 3 (MEDICAL, specialist) at Hospital_3(48): route cost 7 to Building_15(33), battery needed 19 of 80
+[t=10] ROUTE: robot 3 route: 48-41-40-33
+[t=11] COMPLETE: request 1 completed by robot 2 at Building_7(17) (battery 85/100) -> robot AVAILABLE
+[t=11] ENTER: robot 3 (TRAVELLING) enters connection 77: Hospital_3(48) -> Junction_15(41), cost 1
+[t=11] ENTER: robot 8 (TRAVELLING) enters connection 41: Hospital_2(29) -> Building_9(22), cost 4
+[t=11] ENTER: robot 11 (TRAVELLING) enters connection 91: Supply_Depot_3(56) -> Junction_19(49), cost 4
+[t=12] REPORTED: request 11 (SUPPLY, urgency 3, 2 work steps) at Building_10(23) -> PENDING
+[t=12] REPORTED: request 12 (SUPPLY, urgency 2, 3 work steps) at Building_20(52) -> PENDING
+[t=12] REPORTED: request 13 (MEDICAL, urgency 3, 6 work steps) at Junction_9(25) -> PENDING
+[t=12] ENTER: robot 3 (TRAVELLING) enters connection 74: Junction_15(41) -> Building_16(40), cost 1
+[t=12] ENTER: robot 6 (TRAVELLING) enters connection 17: Junction_4(9) -> Charging_Station_2(16), cost 2
+[t=12] COMPLETE: request 2 completed by robot 9 at Building_14(31) (battery 53/90) -> robot AVAILABLE
+[t=12] ARRIVE: robot 12 arrived at Building_15(33); request 7 IN_PROGRESS (6 work steps)
+[t=12] ASSIGN: request 11 (SUPPLY, urgency 3) -> robot 10 (GENERAL) at Charging_Station_7(51): route cost 20 to Building_10(23), battery needed 24 of 110
+[t=12] ROUTE: robot 10 route: 51-52-45-38-31-30-23
+[t=12] ASSIGN: request 13 (MEDICAL, urgency 3) -> robot 2 (MEDICAL, specialist) at Building_7(17): route cost 4 to Junction_9(25), battery needed 16 of 85
+[t=12] ROUTE: robot 2 route: 17-25
+[t=13] ENTER: robot 2 (TRAVELLING) enters connection 100: Building_7(17) -> Junction_9(25), cost 4
+[t=13] ENTER: robot 3 (TRAVELLING) enters connection 62: Building_16(40) -> Building_15(33), cost 5
+[t=13] ENTER: robot 4 (TRAVELLING) enters connection 36: Junction_10(26) -> Charging_Station_3(19), cost 1
+[t=13] COMPLETE: request 3 completed by robot 7 at Building_10(23) (battery 130/150) -> robot AVAILABLE
+[t=13] ENTER: robot 10 (TRAVELLING) enters connection 93: Charging_Station_7(51) -> Building_20(52), cost 6
+[t=13] ASSIGN: request 12 (SUPPLY, urgency 2) -> robot 7 (SUPPLY, specialist) at Building_10(23): route cost 14 to Building_20(52), battery needed 20 of 130
+[t=13] ROUTE: robot 7 route: 23-30-31-38-45-52
+[t=14] ENTER: robot 4 (TRAVELLING) enters connection 35: Charging_Station_3(19) -> Junction_7(20), cost 2
+[t=14] ENTER: robot 6 (TRAVELLING) enters connection 99: Charging_Station_2(16) -> Building_9(22), cost 1
+[t=14] ENTER: robot 7 (TRAVELLING) enters connection 43: Building_10(23) -> Building_13(30), cost 1
+[t=15] REPORTED: request 14 (FIRE, urgency 3, 3 work steps) at Junction_9(25) -> PENDING
+[t=15] REPORTED: request 15 (MEDICAL, urgency 2, 7 work steps) at Building_15(33) -> PENDING
+[t=15] ARRIVE: robot 4 arrived at Junction_7(20); request 5 IN_PROGRESS (4 work steps)
+[t=15] ENTER: robot 6 (TRAVELLING) enters connection 41: Building_9(22) -> Hospital_2(29), cost 4
+[t=15] ENTER: robot 7 (TRAVELLING) enters connection 55: Building_13(30) -> Building_14(31), cost 3
+[t=15] ENTER: robot 8 (TRAVELLING) enters connection 99: Building_9(22) -> Charging_Station_2(16), cost 1
+[t=15] ENTER: robot 11 (TRAVELLING) enters connection 78: Junction_19(49) -> Junction_16(42), cost 1
+[t=15] ASSIGN: request 14 (FIRE, urgency 3) -> robot 5 (FIRE, specialist) at Charging_Station_2(16): route cost 6 to Junction_9(25), battery needed 12 of 120
+[t=15] ROUTE: robot 5 route: 16-17-25
+[t=15] ASSIGN: request 15 (MEDICAL, urgency 2) -> robot 1 (MEDICAL, specialist) at Hospital_1(13): route cost 11 to Building_15(33), battery needed 25 of 100
+[t=15] ROUTE: robot 1 route: 13-20-19-26-33
+[t=16] ENTER: robot 1 (TRAVELLING) enters connection 25: Hospital_1(13) -> Junction_7(20), cost 2
+[t=16] ARRIVE: robot 2 arrived at Junction_9(25); request 13 IN_PROGRESS (6 work steps)
+[t=16] ENTER: robot 5 (TRAVELLING) enters connection 29: Charging_Station_2(16) -> Building_7(17), cost 2
+[t=16] ENTER: robot 8 (TRAVELLING) enters connection 29: Charging_Station_2(16) -> Building_7(17), cost 2
+[t=16] ENTER: robot 11 (TRAVELLING) enters connection 108: Junction_16(42) -> Charging_Station_4(34), cost 1
+[t=17] ARRIVE: robot 3 arrived at Building_15(33); request 10 IN_PROGRESS (6 work steps)
+[t=17] ENTER: robot 11 (TRAVELLING) enters connection 61: Charging_Station_4(34) -> Building_15(33), cost 3
+[t=18] ENTER: robot 1 (TRAVELLING) enters connection 35: Junction_7(20) -> Charging_Station_3(19), cost 2
+[t=18] ENTER: robot 5 (TRAVELLING) enters connection 100: Building_7(17) -> Junction_9(25), cost 4
+[t=18] ENTER: robot 7 (TRAVELLING) enters connection 58: Building_14(31) -> Supply_Depot_2(38), cost 2
+[t=18] ENTER: robot 8 (TRAVELLING) enters connection 19: Building_7(17) -> Junction_5(10), cost 9
+[t=18] COMPLETE: request 7 completed by robot 12 at Building_15(33) (battery 69/110) -> robot AVAILABLE
+[t=19] COMPLETE: request 5 completed by robot 4 at Junction_7(20) (battery 100/120) -> robot AVAILABLE
+[t=19] ENTER: robot 6 (TRAVELLING) enters connection 54: Hospital_2(29) -> Charging_Station_5(36), cost 8
+[t=19] ENTER: robot 10 (TRAVELLING) enters connection 84: Building_20(52) -> Building_18(45), cost 6
+[t=20] EVENT: BLOCK connection 22 (Junction_6(12) - Hospital_1(13)) is now BLOCKED
+[t=20] ENTER: robot 1 (TRAVELLING) enters connection 36: Charging_Station_3(19) -> Junction_10(26), cost 1
+[t=20] ENTER: robot 7 (TRAVELLING) enters connection 71: Supply_Depot_2(38) -> Building_18(45), cost 2
+[t=20] ENTER: robot 11 (TRAVELLING) enters connection 102: Building_15(33) -> Junction_14(39), cost 1
+[t=21] ENTER: robot 1 (TRAVELLING) enters connection 49: Junction_10(26) -> Building_15(33), cost 6
+[t=21] ARRIVE: robot 5 arrived at Junction_9(25); request 14 IN_PROGRESS (3 work steps)
+[t=21] ENTER: robot 11 (TRAVELLING) enters connection 70: Junction_14(39) -> Supply_Depot_2(38), cost 1
+[t=22] COMPLETE: request 13 completed by robot 2 at Junction_9(25) (battery 69/100) -> robot AVAILABLE
+[t=22] ENTER: robot 7 (TRAVELLING) enters connection 84: Building_18(45) -> Building_20(52), cost 6
+[t=22] ENTER: robot 11 (TRAVELLING) enters connection 58: Supply_Depot_2(38) -> Building_14(31), cost 2
+[t=23] REPORTED: request 16 (FIRE, urgency 1, 8 work steps) at Building_22(55) -> PENDING
+[t=23] COMPLETE: request 10 completed by robot 3 at Building_15(33) (battery 61/100) -> robot AVAILABLE
+[t=23] ASSIGN: request 16 (FIRE, urgency 1) -> robot 4 (FIRE, specialist) at Junction_7(20): route cost 15 to Building_22(55), battery needed 31 of 100
+[t=23] ROUTE: robot 4 route: 20-19-26-27-34-42-49-48-54-55
+[t=24] ENTER: robot 4 (TRAVELLING) enters connection 35: Junction_7(20) -> Charging_Station_3(19), cost 2
+[t=24] COMPLETE: request 14 completed by robot 5 at Junction_9(25) (battery 108/120) -> robot AVAILABLE
+[t=24] ENTER: robot 11 (TRAVELLING) enters connection 55: Building_14(31) -> Building_13(30), cost 3
+[t=25] ENTER: robot 10 (TRAVELLING) enters connection 71: Building_18(45) -> Supply_Depot_2(38), cost 2
+[t=26] ARRIVE: robot 1 arrived at Building_15(33); request 15 IN_PROGRESS (7 work steps)
+[t=26] ENTER: robot 4 (TRAVELLING) enters connection 36: Charging_Station_3(19) -> Junction_10(26), cost 1
+[t=26] ARRIVE: robot 8 arrived at Junction_5(10); request 4 IN_PROGRESS (6 work steps)
+[t=27] ENTER: robot 4 (TRAVELLING) enters connection 48: Junction_10(26) -> Junction_11(27), cost 1
+[t=27] ENTER: robot 6 (TRAVELLING) enters connection 67: Charging_Station_5(36) -> Junction_17(43), cost 9
+[t=27] ARRIVE: robot 7 arrived at Building_20(52); request 12 IN_PROGRESS (3 work steps)
+[t=27] ENTER: robot 10 (TRAVELLING) enters connection 58: Supply_Depot_2(38) -> Building_14(31), cost 2
+[t=27] ENTER: robot 11 (TRAVELLING) enters connection 43: Building_13(30) -> Building_10(23), cost 1
+[t=28] ENTER: robot 4 (TRAVELLING) enters connection 51: Junction_11(27) -> Charging_Station_4(34), cost 3
+[t=28] ENTER: robot 11 (TRAVELLING) enters connection 40: Building_10(23) -> Building_9(22), cost 4
+[t=29] ENTER: robot 10 (TRAVELLING) enters connection 55: Building_14(31) -> Building_13(30), cost 3
+[t=30] COMPLETE: request 12 completed by robot 7 at Building_20(52) (battery 110/150) -> robot AVAILABLE
+[t=31] ENTER: robot 4 (TRAVELLING) enters connection 108: Charging_Station_4(34) -> Junction_16(42), cost 1
+[t=32] ENTER: robot 4 (TRAVELLING) enters connection 78: Junction_16(42) -> Junction_19(49), cost 1
+[t=32] COMPLETE: request 4 completed by robot 8 at Junction_5(10) (battery 54/90) -> robot AVAILABLE
+[t=32] ENTER: robot 10 (TRAVELLING) enters connection 43: Building_13(30) -> Building_10(23), cost 1
+[t=32] ARRIVE: robot 10 arrived at Building_10(23); request 11 IN_PROGRESS (2 work steps)
+[t=32] ENTER: robot 11 (TRAVELLING) enters connection 28: Building_9(22) -> Building_6(15), cost 6
+[t=33] COMPLETE: request 15 completed by robot 1 at Building_15(33) (battery 75/100) -> robot AVAILABLE
+[t=33] ENTER: robot 4 (TRAVELLING) enters connection 89: Junction_19(49) -> Hospital_3(48), cost 3
+[t=34] COMPLETE: request 11 completed by robot 10 at Building_10(23) (battery 86/110) -> robot AVAILABLE
+[t=35] EVENT: BLOCK connection 3 (Supply_Depot_1(2) - Building_1(3)) is now BLOCKED
+[t=36] ENTER: robot 4 (TRAVELLING) enters connection 104: Hospital_3(48) -> Building_21(54), cost 1
+[t=36] ENTER: robot 6 (TRAVELLING) enters connection 80: Junction_17(43) -> Building_19(50), cost 8
+[t=37] ENTER: robot 4 (TRAVELLING) enters connection 96: Building_21(54) -> Building_22(55), cost 2
+[t=37] ARRIVE: robot 11 arrived at Building_6(15); request 8 IN_PROGRESS (2 work steps)
+[t=38] ARRIVE: robot 4 arrived at Building_22(55); request 16 IN_PROGRESS (8 work steps)
+[t=39] REPORTED: request 17 (FIRE, urgency 4, 5 work steps) at Junction_20(53) -> PENDING
+[t=39] COMPLETE: request 8 completed by robot 11 at Building_6(15) (battery 79/110) -> robot AVAILABLE
+[t=39] ASSIGN: request 17 (FIRE, urgency 4) -> robot 5 (FIRE, specialist) at Junction_9(25): route cost 13 to Junction_20(53), battery needed 23 of 108
+[t=39] ROUTE: robot 5 route: 25-32-40-41-48-54-53
+[t=40] REPORTED: request 18 (MEDICAL, urgency 5, 3 work steps) at Building_13(30) -> PENDING
+[t=40] ENTER: robot 5 (TRAVELLING) enters connection 47: Junction_9(25) -> Command_Center(32), cost 3
+[t=40] ASSIGN: request 18 (MEDICAL, urgency 5) -> robot 1 (MEDICAL, specialist) at Building_15(33): route cost 7 to Building_13(30), battery needed 13 of 75
+[t=40] ROUTE: robot 1 route: 33-39-38-31-30
+[t=41] REPORTED: request 19 (MEDICAL, urgency 1, 3 work steps) at Building_18(45) -> PENDING
+[t=41] ENTER: robot 1 (TRAVELLING) enters connection 102: Building_15(33) -> Junction_14(39), cost 1
+[t=41] ASSIGN: request 19 (MEDICAL, urgency 1) -> robot 3 (MEDICAL, specialist) at Building_15(33): route cost 4 to Building_18(45), battery needed 10 of 61
+[t=41] ROUTE: robot 3 route: 33-39-45
+[t=42] ENTER: robot 1 (TRAVELLING) enters connection 70: Junction_14(39) -> Supply_Depot_2(38), cost 1
+[t=42] ENTER: robot 3 (TRAVELLING) enters connection 102: Building_15(33) -> Junction_14(39), cost 1
+[t=43] ENTER: robot 1 (TRAVELLING) enters connection 58: Supply_Depot_2(38) -> Building_14(31), cost 2
+[t=43] ENTER: robot 3 (TRAVELLING) enters connection 114: Junction_14(39) -> Building_18(45), cost 3
+[t=43] ENTER: robot 5 (TRAVELLING) enters connection 109: Command_Center(32) -> Building_16(40), cost 3
+[t=43] ARRIVE: robot 6 arrived at Building_19(50); request 6 IN_PROGRESS (5 work steps)
+[t=45] EVENT: STATION_DOWN Charging_Station_3(19): the charging station is out of service
+[t=45] ENTER: robot 1 (TRAVELLING) enters connection 55: Building_14(31) -> Building_13(30), cost 3
+[t=45] ARRIVE: robot 3 arrived at Building_18(45); request 19 IN_PROGRESS (3 work steps)
+[t=46] REPORTED: request 20 (FIRE, urgency 5, 3 work steps) at Junction_11(27) -> PENDING
+[t=46] COMPLETE: request 16 completed by robot 4 at Building_22(55) (battery 69/120) -> robot AVAILABLE
+[t=46] ENTER: robot 5 (TRAVELLING) enters connection 74: Building_16(40) -> Junction_15(41), cost 1
+[t=46] ASSIGN: request 20 (FIRE, urgency 5) -> robot 4 (FIRE, specialist) at Building_22(55): route cost 11 to Junction_11(27), battery needed 17 of 69
+[t=46] ROUTE: robot 4 route: 55-54-48-49-42-34-27
+[t=47] ARRIVE: robot 1 arrived at Building_13(30); request 18 IN_PROGRESS (3 work steps)
+[t=47] ENTER: robot 4 (TRAVELLING) enters connection 96: Building_22(55) -> Building_21(54), cost 2
+[t=47] ENTER: robot 5 (TRAVELLING) enters connection 77: Junction_15(41) -> Hospital_3(48), cost 1
+[t=48] COMPLETE: request 19 completed by robot 3 at Building_18(45) (battery 51/100) -> robot AVAILABLE
+[t=48] ENTER: robot 5 (TRAVELLING) enters connection 104: Hospital_3(48) -> Building_21(54), cost 1
+[t=48] COMPLETE: request 6 completed by robot 6 at Building_19(50) (battery 72/150) -> robot AVAILABLE
+[t=48] CHARGE_GO: robot 6 (battery below 50%, battery 72/150) RETURNING to station Charging_Station_7(51), route cost 7: 50-51
+[t=49] REPORTED: request 21 (SUPPLY, urgency 1, 2 work steps) at Building_6(15) -> PENDING
+[t=49] ENTER: robot 4 (TRAVELLING) enters connection 104: Building_21(54) -> Hospital_3(48), cost 1
+[t=49] ENTER: robot 5 (TRAVELLING) enters connection 95: Building_21(54) -> Junction_20(53), cost 4
+[t=49] ENTER: robot 6 (RETURNING) enters connection 92: Building_19(50) -> Charging_Station_7(51), cost 7
+[t=49] ASSIGN: request 21 (SUPPLY, urgency 1) -> robot 7 (SUPPLY, specialist) at Building_20(52): route cost 24 to Building_6(15), battery needed 28 of 110
+[t=49] ROUTE: robot 7 route: 52-45-38-31-30-23-22-15
+[t=50] COMPLETE: request 18 completed by robot 1 at Building_13(30) (battery 62/100) -> robot AVAILABLE
+[t=50] ENTER: robot 4 (TRAVELLING) enters connection 89: Hospital_3(48) -> Junction_19(49), cost 3
+[t=50] ENTER: robot 7 (TRAVELLING) enters connection 84: Building_20(52) -> Building_18(45), cost 6
+[t=52] REPORTED: request 22 (FIRE, urgency 1, 8 work steps) at Building_17(44) -> PENDING
+[t=52] ARRIVE: robot 5 arrived at Junction_20(53); request 17 IN_PROGRESS (5 work steps)
+[t=52] ASSIGN: request 22 (FIRE, urgency 1) -> robot 12 (GENERAL) at Building_15(33): route cost 13 to Building_17(44), battery needed 29 of 69
+[t=52] ROUTE: robot 12 route: 33-39-38-37-44
+[t=53] ENTER: robot 4 (TRAVELLING) enters connection 78: Junction_19(49) -> Junction_16(42), cost 1
+[t=53] ENTER: robot 12 (TRAVELLING) enters connection 102: Building_15(33) -> Junction_14(39), cost 1
+[t=54] ENTER: robot 4 (TRAVELLING) enters connection 108: Junction_16(42) -> Charging_Station_4(34), cost 1
+[t=54] ENTER: robot 12 (TRAVELLING) enters connection 70: Junction_14(39) -> Supply_Depot_2(38), cost 1
+[t=55] EVENT: UNBLOCK connection 22 (Junction_6(12) - Hospital_1(13)) is now OPEN
+[t=55] ENTER: robot 4 (TRAVELLING) enters connection 51: Charging_Station_4(34) -> Junction_11(27), cost 3
+[t=55] CHARGE_START: robot 6 reached station Charging_Station_7(51) -> RECHARGING (battery 65/150)
+[t=55] ENTER: robot 12 (TRAVELLING) enters connection 68: Supply_Depot_2(38) -> Junction_13(37), cost 4
+[t=56] ENTER: robot 7 (TRAVELLING) enters connection 71: Building_18(45) -> Supply_Depot_2(38), cost 2
+[t=57] REPORTED: request 23 (SUPPLY, urgency 1, 4 work steps) at Building_14(31) -> PENDING
+[t=57] ARRIVE: robot 4 arrived at Junction_11(27); request 20 IN_PROGRESS (3 work steps)
+[t=57] COMPLETE: request 17 completed by robot 5 at Junction_20(53) (battery 85/120) -> robot AVAILABLE
+[t=57] CHARGE_STOP: robot 6 stops charging at Charging_Station_7(51) to take request 23 (battery kept: 75/150)
+[t=57] ASSIGN: request 23 (SUPPLY, urgency 1) -> robot 6 (SUPPLY, specialist) at Charging_Station_7(51): route cost 16 to Building_14(31), battery needed 24 of 75
+[t=57] ROUTE: robot 6 route: 51-52-45-38-31
+[t=58] ENTER: robot 6 (TRAVELLING) enters connection 93: Charging_Station_7(51) -> Building_20(52), cost 6
+[t=58] ENTER: robot 7 (TRAVELLING) enters connection 58: Supply_Depot_2(38) -> Building_14(31), cost 2
+[t=59] ENTER: robot 12 (TRAVELLING) enters connection 69: Junction_13(37) -> Building_17(44), cost 7
+[t=60] EVENT: UNBLOCK connection 11 (Charging_Station_1(6) - Building_2(7)) is now OPEN
+[t=60] REPORTED: request 24 (FIRE, urgency 2, 6 work steps) at Junction_10(26) -> PENDING
+[t=60] COMPLETE: request 20 completed by robot 4 at Junction_11(27) (battery 52/120) -> robot AVAILABLE
+[t=60] ENTER: robot 7 (TRAVELLING) enters connection 55: Building_14(31) -> Building_13(30), cost 3
+[t=60] ASSIGN: request 24 (FIRE, urgency 2) -> robot 4 (FIRE, specialist) at Junction_11(27): route cost 1 to Junction_10(26), battery needed 13 of 52
+[t=60] ROUTE: robot 4 route: 27-26
+[t=60] ASSIGN: request 9 (MEDICAL, urgency 1) -> robot 2 (MEDICAL, specialist) at Junction_9(25): route cost 27 to Building_2(7), battery needed 33 of 69
+[t=60] ROUTE: robot 2 route: 25-26-19-20-13-6-7
+[t=61] ENTER: robot 2 (TRAVELLING) enters connection 46: Junction_9(25) -> Junction_10(26), cost 6
+[t=61] ENTER: robot 4 (TRAVELLING) enters connection 48: Junction_11(27) -> Junction_10(26), cost 1
+[t=61] ARRIVE: robot 4 arrived at Junction_10(26); request 24 IN_PROGRESS (6 work steps)
+[t=63] REPORTED: request 25 (SUPPLY, urgency 5, 6 work steps) at Building_5(14) -> PENDING
+[t=63] ENTER: robot 7 (TRAVELLING) enters connection 43: Building_13(30) -> Building_10(23), cost 1
+[t=63] ASSIGN: request 25 (SUPPLY, urgency 5) -> robot 10 (GENERAL) at Building_10(23): route cost 22 to Building_5(14), battery needed 34 of 86
+[t=63] ROUTE: robot 10 route: 23-30-31-38-39-33-26-19-20-14
+[t=64] ENTER: robot 6 (TRAVELLING) enters connection 84: Building_20(52) -> Building_18(45), cost 6
+[t=64] ENTER: robot 7 (TRAVELLING) enters connection 40: Building_10(23) -> Building_9(22), cost 4
+[t=64] ENTER: robot 10 (TRAVELLING) enters connection 43: Building_10(23) -> Building_13(30), cost 1
+[t=65] ENTER: robot 10 (TRAVELLING) enters connection 55: Building_13(30) -> Building_14(31), cost 3
+[t=65] ARRIVE: robot 12 arrived at Building_17(44); request 22 IN_PROGRESS (8 work steps)
+[t=67] ENTER: robot 2 (TRAVELLING) enters connection 36: Junction_10(26) -> Charging_Station_3(19), cost 1
+[t=67] COMPLETE: request 24 completed by robot 4 at Junction_10(26) (battery 39/120) -> robot AVAILABLE
+[t=67] CHARGE_GO: robot 4 (battery below 50%, battery 39/120) RETURNING to station Charging_Station_4(34), route cost 4: 26-27-34
+[t=68] REPORTED: request 26 (FIRE, urgency 2, 2 work steps) at Building_9(22) -> PENDING
+[t=68] ENTER: robot 2 (TRAVELLING) enters connection 35: Charging_Station_3(19) -> Junction_7(20), cost 2
+[t=68] ENTER: robot 4 (RETURNING) enters connection 48: Junction_10(26) -> Junction_11(27), cost 1
+[t=68] ENTER: robot 7 (TRAVELLING) enters connection 28: Building_9(22) -> Building_6(15), cost 6
+[t=68] ENTER: robot 10 (TRAVELLING) enters connection 58: Building_14(31) -> Supply_Depot_2(38), cost 2
+[t=68] ASSIGN: request 26 (FIRE, urgency 2) -> robot 5 (FIRE, specialist) at Junction_20(53): route cost 20 to Building_9(22), battery needed 24 of 85
+[t=68] ROUTE: robot 5 route: 53-54-48-41-40-32-25-17-16-22
+[t=69] ENTER: robot 4 (RETURNING) enters connection 51: Junction_11(27) -> Charging_Station_4(34), cost 3
+[t=69] ENTER: robot 5 (TRAVELLING) enters connection 95: Junction_20(53) -> Building_21(54), cost 4
+[t=70] EVENT: BLOCK connection 28 (Building_6(15) - Building_9(22)) is now BLOCKED
+[t=70] INFO: robot 7 is already on connection 28 and finishes crossing it
+[t=70] ENTER: robot 2 (TRAVELLING) enters connection 25: Junction_7(20) -> Hospital_1(13), cost 2
+[t=70] ENTER: robot 6 (TRAVELLING) enters connection 71: Building_18(45) -> Supply_Depot_2(38), cost 2
+[t=70] ENTER: robot 10 (TRAVELLING) enters connection 70: Supply_Depot_2(38) -> Junction_14(39), cost 1
+[t=71] REPORTED: request 27 (MEDICAL, urgency 4, 2 work steps) at Junction_11(27) -> PENDING
+[t=71] CHARGE_START: robot 4 reached station Charging_Station_4(34) -> RECHARGING (battery 35/120)
+[t=71] ENTER: robot 10 (TRAVELLING) enters connection 102: Junction_14(39) -> Building_15(33), cost 1
+[t=71] ASSIGN: request 27 (MEDICAL, urgency 4) -> robot 3 (MEDICAL, specialist) at Building_18(45): route cost 10 to Junction_11(27), battery needed 14 of 51
+[t=71] ROUTE: robot 3 route: 45-39-33-34-27
+[t=72] ENTER: robot 2 (TRAVELLING) enters connection 12: Hospital_1(13) -> Charging_Station_1(6), cost 9
+[t=72] ENTER: robot 3 (TRAVELLING) enters connection 114: Building_18(45) -> Junction_14(39), cost 3
+[t=72] ENTER: robot 6 (TRAVELLING) enters connection 58: Supply_Depot_2(38) -> Building_14(31), cost 2
+[t=72] ENTER: robot 10 (TRAVELLING) enters connection 49: Building_15(33) -> Junction_10(26), cost 6
+[t=73] ENTER: robot 5 (TRAVELLING) enters connection 104: Building_21(54) -> Hospital_3(48), cost 1
+[t=73] ARRIVE: robot 6 arrived at Building_14(31); request 23 IN_PROGRESS (4 work steps)
+[t=73] ARRIVE: robot 7 arrived at Building_6(15); request 21 IN_PROGRESS (2 work steps)
+[t=73] COMPLETE: request 22 completed by robot 12 at Building_17(44) (battery 40/110) -> robot AVAILABLE
+[t=73] CHARGE_GO: robot 12 (battery below 50%, battery 40/110) RETURNING to station Charging_Station_7(51), route cost 5: 44-51
+[t=74] ENTER: robot 5 (TRAVELLING) enters connection 77: Hospital_3(48) -> Junction_15(41), cost 1
+[t=74] ENTER: robot 12 (RETURNING) enters connection 82: Building_17(44) -> Charging_Station_7(51), cost 5
+[t=75] EVENT: SET_URGENCY request 21 urgency 1 -> 5 (request is IN_PROGRESS)
+[t=75] ENTER: robot 3 (TRAVELLING) enters connection 102: Junction_14(39) -> Building_15(33), cost 1
+[t=75] ENTER: robot 5 (TRAVELLING) enters connection 74: Junction_15(41) -> Building_16(40), cost 1
+[t=75] COMPLETE: request 21 completed by robot 7 at Building_6(15) (battery 82/150) -> robot AVAILABLE
+[t=76] ENTER: robot 3 (TRAVELLING) enters connection 61: Building_15(33) -> Charging_Station_4(34), cost 3
+[t=76] ENTER: robot 5 (TRAVELLING) enters connection 109: Building_16(40) -> Command_Center(32), cost 3
+[t=77] COMPLETE: request 23 completed by robot 6 at Building_14(31) (battery 51/150) -> robot AVAILABLE
+[t=77] CHARGE_GO: robot 6 (battery below 50%, battery 51/150) RETURNING to station Charging_Station_6(46), route cost 5: 31-38-39-46
+[t=78] ENTER: robot 6 (RETURNING) enters connection 58: Building_14(31) -> Supply_Depot_2(38), cost 2
+[t=78] ENTER: robot 10 (TRAVELLING) enters connection 36: Junction_10(26) -> Charging_Station_3(19), cost 1
+[t=78] CHARGE_START: robot 12 reached station Charging_Station_7(51) -> RECHARGING (battery 35/110)
+[t=79] ENTER: robot 3 (TRAVELLING) enters connection 51: Charging_Station_4(34) -> Junction_11(27), cost 3
+[t=79] ENTER: robot 5 (TRAVELLING) enters connection 47: Command_Center(32) -> Junction_9(25), cost 3
+[t=79] ENTER: robot 10 (TRAVELLING) enters connection 35: Charging_Station_3(19) -> Junction_7(20), cost 2
+[t=80] EVENT: ROBOT_OFFLINE robot 2 (was TRAVELLING at Hospital_1(13), battery 50/100)
+[t=80] INFO: robot 2 was on connection 12; placed back at Hospital_1(13), road progress cleared
+[t=80] TASK_RETURN: request 9 returns to PENDING (reassignment 1): its robot went offline
+[t=80] REPORTED: request 28 (MEDICAL, urgency 4, 4 work steps) at Building_3(8) -> PENDING
+[t=80] ENTER: robot 6 (RETURNING) enters connection 70: Supply_Depot_2(38) -> Junction_14(39), cost 1
+[t=80] ASSIGN: request 28 (MEDICAL, urgency 4) -> robot 1 (MEDICAL, specialist) at Building_13(30): route cost 12 to Building_3(8), battery needed 20 of 62
+[t=80] ROUTE: robot 1 route: 30-23-16-9-8
+[t=80] ASSIGN: request 9 (MEDICAL, urgency 1) -> robot 11 (GENERAL) at Building_6(15): route cost 43 to Building_2(7), battery needed 49 of 79
+[t=80] ROUTE: robot 11 route: 15-9-16-17-25-26-19-20-13-6-7
+[t=81] ENTER: robot 1 (TRAVELLING) enters connection 43: Building_13(30) -> Building_10(23), cost 1
+[t=81] ARRIVE: robot 3 arrived at Junction_11(27); request 27 IN_PROGRESS (2 work steps)
+[t=81] ENTER: robot 6 (RETURNING) enters connection 73: Junction_14(39) -> Charging_Station_6(46), cost 2
+[t=81] ENTER: robot 10 (TRAVELLING) enters connection 117: Junction_7(20) -> Building_5(14), cost 5
+[t=81] ENTER: robot 11 (TRAVELLING) enters connection 107: Building_6(15) -> Junction_4(9), cost 8
+[t=82] REPORTED: request 29 (SEARCH, urgency 3, 7 work steps) at Building_21(54) -> PENDING
+[t=82] ENTER: robot 1 (TRAVELLING) enters connection 30: Building_10(23) -> Charging_Station_2(16), cost 4
+[t=82] ENTER: robot 5 (TRAVELLING) enters connection 100: Junction_9(25) -> Building_7(17), cost 4
+[t=82] CHARGE_START: robot 6 reached station Charging_Station_6(46) -> RECHARGING (battery 46/150)
+[t=82] ASSIGN: request 29 (SEARCH, urgency 3) -> robot 9 (SEARCH, specialist) at Building_14(31): route cost 10 to Building_21(54), battery needed 24 of 53
+[t=82] ROUTE: robot 9 route: 31-38-39-46-47-54
+[t=83] COMPLETE: request 27 completed by robot 3 at Junction_11(27) (battery 37/100) -> robot AVAILABLE
+[t=83] ENTER: robot 9 (TRAVELLING) enters connection 58: Building_14(31) -> Supply_Depot_2(38), cost 2
+[t=83] CHARGE_GO: robot 3 (battery below 50%, battery 37/100) RETURNING to station Charging_Station_4(34), route cost 3: 27-34
+[t=84] ENTER: robot 3 (RETURNING) enters connection 51: Junction_11(27) -> Charging_Station_4(34), cost 3
+[t=85] ENTER: robot 9 (TRAVELLING) enters connection 70: Supply_Depot_2(38) -> Junction_14(39), cost 1
+[t=85] ARRIVE: robot 10 arrived at Building_5(14); request 25 IN_PROGRESS (6 work steps)
+[t=86] ENTER: robot 1 (TRAVELLING) enters connection 17: Charging_Station_2(16) -> Junction_4(9), cost 2
+[t=86] CHARGE_START: robot 3 reached station Charging_Station_4(34) -> RECHARGING (battery 34/100)
+[t=86] ENTER: robot 5 (TRAVELLING) enters connection 29: Building_7(17) -> Charging_Station_2(16), cost 2
+[t=86] ENTER: robot 9 (TRAVELLING) enters connection 73: Junction_14(39) -> Charging_Station_6(46), cost 2
+[t=88] REPORTED: request 30 (MEDICAL, urgency 3, 5 work steps) at Building_4(11) -> PENDING
+[t=88] REPORTED: request 31 (MEDICAL, urgency 1, 6 work steps) at Junction_17(43) -> PENDING
+[t=88] ENTER: robot 1 (TRAVELLING) enters connection 14: Junction_4(9) -> Building_3(8), cost 5
+[t=88] CHARGE_FULL: robot 4 fully charged at Charging_Station_4(34) (120/120) -> AVAILABLE
+[t=88] ENTER: robot 5 (TRAVELLING) enters connection 99: Charging_Station_2(16) -> Building_9(22), cost 1
+[t=88] ARRIVE: robot 5 arrived at Building_9(22); request 26 IN_PROGRESS (2 work steps)
+[t=88] ENTER: robot 9 (TRAVELLING) enters connection 85: Charging_Station_6(46) -> Junction_18(47), cost 2
+[t=88] CHARGE_STOP: robot 3 stops charging at Charging_Station_4(34) to take request 30 (battery kept: 44/100)
+[t=88] ASSIGN: request 30 (MEDICAL, urgency 3) -> robot 3 (MEDICAL, specialist) at Charging_Station_4(34): route cost 16 to Building_4(11), battery needed 26 of 44
+[t=88] ROUTE: robot 3 route: 34-27-26-19-20-13-5-11
+[t=88] CHARGE_STOP: robot 12 stops charging at Charging_Station_7(51) to take request 31 (battery kept: 85/110)
+[t=88] ASSIGN: request 31 (MEDICAL, urgency 1) -> robot 12 (GENERAL) at Charging_Station_7(51): route cost 14 to Junction_17(43), battery needed 26 of 85
+[t=88] ROUTE: robot 12 route: 51-44-43
+[t=89] ENTER: robot 3 (TRAVELLING) enters connection 51: Charging_Station_4(34) -> Junction_11(27), cost 3
+[t=89] ENTER: robot 11 (TRAVELLING) enters connection 17: Junction_4(9) -> Charging_Station_2(16), cost 2
+[t=89] ENTER: robot 12 (TRAVELLING) enters connection 82: Charging_Station_7(51) -> Building_17(44), cost 5
+[t=90] EVENT: UNBLOCK connection 3 (Supply_Depot_1(2) - Building_1(3)) is now OPEN
+[t=90] COMPLETE: request 26 completed by robot 5 at Building_9(22) (battery 61/120) -> robot AVAILABLE
+[t=90] ENTER: robot 9 (TRAVELLING) enters connection 88: Junction_18(47) -> Building_21(54), cost 3
+[t=91] REPORTED: request 32 (SEARCH, urgency 2, 8 work steps) at Building_18(45) -> PENDING
+[t=91] COMPLETE: request 25 completed by robot 10 at Building_5(14) (battery 52/110) -> robot AVAILABLE
+[t=91] ENTER: robot 11 (TRAVELLING) enters connection 29: Charging_Station_2(16) -> Building_7(17), cost 2
+[t=91] ASSIGN: request 32 (SEARCH, urgency 2) -> robot 8 (SEARCH, specialist) at Junction_5(10): route cost 21 to Building_18(45), battery needed 37 of 54
+[t=91] ROUTE: robot 8 route: 10-17-25-32-38-45
+[t=91] CHARGE_GO: robot 10 (battery below 50%, battery 52/110) RETURNING to station Charging_Station_4(34), route cost 12: 14-20-19-26-27-34
+[t=92] REPORTED: request 33 (FIRE, urgency 4, 6 work steps) at Building_13(30) -> PENDING
+[t=92] ARRIVE: robot 1 arrived at Building_3(8); request 28 IN_PROGRESS (4 work steps)
+[t=92] ENTER: robot 3 (TRAVELLING) enters connection 48: Junction_11(27) -> Junction_10(26), cost 1
+[t=92] ENTER: robot 8 (TRAVELLING) enters connection 19: Junction_5(10) -> Building_7(17), cost 9
+[t=92] ARRIVE: robot 9 arrived at Building_21(54); request 29 IN_PROGRESS (7 work steps)
+[t=92] ENTER: robot 10 (RETURNING) enters connection 117: Building_5(14) -> Junction_7(20), cost 5
+[t=92] ASSIGN: request 33 (FIRE, urgency 4) -> robot 5 (FIRE, specialist) at Building_9(22): route cost 5 to Building_13(30), battery needed 17 of 61
+[t=92] ROUTE: robot 5 route: 22-23-30
+[t=93] REPORTED: request 34 (SUPPLY, urgency 1, 2 work steps) at Building_13(30) -> PENDING
+[t=93] ENTER: robot 3 (TRAVELLING) enters connection 36: Junction_10(26) -> Charging_Station_3(19), cost 1
+[t=93] ENTER: robot 5 (TRAVELLING) enters connection 40: Building_9(22) -> Building_10(23), cost 4
+[t=93] ENTER: robot 11 (TRAVELLING) enters connection 100: Building_7(17) -> Junction_9(25), cost 4
+[t=93] CHARGE_STOP: robot 6 stops charging at Charging_Station_6(46) to take request 34 (battery kept: 101/150)
+[t=93] ASSIGN: request 34 (SUPPLY, urgency 1) -> robot 6 (SUPPLY, specialist) at Charging_Station_6(46): route cost 8 to Building_13(30), battery needed 12 of 101
+[t=93] ROUTE: robot 6 route: 46-39-38-31-30
+[t=94] ENTER: robot 3 (TRAVELLING) enters connection 35: Charging_Station_3(19) -> Junction_7(20), cost 2
+[t=94] ENTER: robot 6 (TRAVELLING) enters connection 73: Charging_Station_6(46) -> Junction_14(39), cost 2
+[t=94] ENTER: robot 12 (TRAVELLING) enters connection 79: Building_17(44) -> Junction_17(43), cost 9
+[t=96] REPORTED: request 35 (MEDICAL, urgency 4, 8 work steps) at Junction_4(9) -> PENDING
+[t=96] COMPLETE: request 28 completed by robot 1 at Building_3(8) (battery 42/100) -> robot AVAILABLE
+[t=96] ENTER: robot 3 (TRAVELLING) enters connection 25: Junction_7(20) -> Hospital_1(13), cost 2
+[t=96] ENTER: robot 6 (TRAVELLING) enters connection 70: Junction_14(39) -> Supply_Depot_2(38), cost 1
+[t=96] ASSIGN: request 35 (MEDICAL, urgency 4) -> robot 1 (MEDICAL, specialist) at Building_3(8): route cost 5 to Junction_4(9), battery needed 21 of 42
+[t=96] ROUTE: robot 1 route: 8-9
+[t=97] ENTER: robot 1 (TRAVELLING) enters connection 14: Building_3(8) -> Junction_4(9), cost 5
+[t=97] ENTER: robot 5 (TRAVELLING) enters connection 43: Building_10(23) -> Building_13(30), cost 1
+[t=97] ARRIVE: robot 5 arrived at Building_13(30); request 33 IN_PROGRESS (6 work steps)
+[t=97] ENTER: robot 6 (TRAVELLING) enters connection 58: Supply_Depot_2(38) -> Building_14(31), cost 2
+[t=97] ENTER: robot 10 (RETURNING) enters connection 35: Junction_7(20) -> Charging_Station_3(19), cost 2
+[t=97] ENTER: robot 11 (TRAVELLING) enters connection 46: Junction_9(25) -> Junction_10(26), cost 6
+[t=98] ENTER: robot 3 (TRAVELLING) enters connection 106: Hospital_1(13) -> Junction_3(5), cost 4
+[t=99] ENTER: robot 6 (TRAVELLING) enters connection 55: Building_14(31) -> Building_13(30), cost 3
+[t=99] COMPLETE: request 29 completed by robot 9 at Building_21(54) (battery 29/90) -> robot AVAILABLE
+[t=99] ENTER: robot 10 (RETURNING) enters connection 36: Charging_Station_3(19) -> Junction_10(26), cost 1
+[t=99] CHARGE_GO: robot 9 (battery below 50%, battery 29/90) RETURNING to station Charging_Station_6(46), route cost 5: 54-47-46
+[t=100] EVENT: STATION_UP Charging_Station_3(19): the charging station is working again
+[t=100] ENTER: robot 9 (RETURNING) enters connection 88: Building_21(54) -> Junction_18(47), cost 3
+[t=100] ENTER: robot 10 (RETURNING) enters connection 48: Junction_10(26) -> Junction_11(27), cost 1
+[t=101] ARRIVE: robot 1 arrived at Junction_4(9); request 35 IN_PROGRESS (8 work steps)
+[t=101] ARRIVE: robot 6 arrived at Building_13(30); request 34 IN_PROGRESS (2 work steps)
+[t=101] ENTER: robot 8 (TRAVELLING) enters connection 100: Building_7(17) -> Junction_9(25), cost 4
+[t=101] ENTER: robot 10 (RETURNING) enters connection 51: Junction_11(27) -> Charging_Station_4(34), cost 3
+[t=102] ENTER: robot 3 (TRAVELLING) enters connection 101: Junction_3(5) -> Building_4(11), cost 3
+[t=102] ARRIVE: robot 12 arrived at Junction_17(43); request 31 IN_PROGRESS (6 work steps)
+[t=103] REPORTED: request 36 (MEDICAL, urgency 3, 8 work steps) at Junction_10(26) -> PENDING
+[t=103] COMPLETE: request 33 completed by robot 5 at Building_13(30) (battery 44/120) -> robot AVAILABLE
+[t=103] COMPLETE: request 34 completed by robot 6 at Building_13(30) (battery 89/150) -> robot AVAILABLE
+[t=103] ENTER: robot 9 (RETURNING) enters connection 85: Junction_18(47) -> Charging_Station_6(46), cost 2
+[t=103] CHARGE_START: robot 10 reached station Charging_Station_4(34) -> RECHARGING (battery 40/110)
+[t=103] ENTER: robot 11 (TRAVELLING) enters connection 36: Junction_10(26) -> Charging_Station_3(19), cost 1
+[t=103] CHARGE_STOP: robot 10 stops charging at Charging_Station_4(34) to take request 36 (battery kept: 40/110)
+[t=103] ASSIGN: request 36 (MEDICAL, urgency 3) -> robot 10 (GENERAL) at Charging_Station_4(34): route cost 4 to Junction_10(26), battery needed 20 of 40
+[t=103] ROUTE: robot 10 route: 34-27-26
+[t=103] CHARGE_GO: robot 5 (battery below 50%, battery 44/120) RETURNING to station Charging_Station_2(16), route cost 5: 30-23-16
+[t=104] ARRIVE: robot 3 arrived at Building_4(11); request 30 IN_PROGRESS (5 work steps)
+[t=104] ENTER: robot 5 (RETURNING) enters connection 43: Building_13(30) -> Building_10(23), cost 1
+[t=104] CHARGE_START: robot 9 reached station Charging_Station_6(46) -> RECHARGING (battery 24/90)
+[t=104] ENTER: robot 10 (TRAVELLING) enters connection 51: Charging_Station_4(34) -> Junction_11(27), cost 3
+[t=104] ENTER: robot 11 (TRAVELLING) enters connection 35: Charging_Station_3(19) -> Junction_7(20), cost 2
+[t=105] REPORTED: request 37 (SEARCH, urgency 2, 4 work steps) at Junction_8(21) -> PENDING
+[t=105] ENTER: robot 5 (RETURNING) enters connection 30: Building_10(23) -> Charging_Station_2(16), cost 4
+[t=105] ENTER: robot 8 (TRAVELLING) enters connection 47: Junction_9(25) -> Command_Center(32), cost 3
+[t=105] CHARGE_STOP: robot 9 stops charging at Charging_Station_6(46) to take request 37 (battery kept: 29/90)
+[t=105] ASSIGN: request 37 (SEARCH, urgency 2) -> robot 9 (SEARCH, specialist) at Charging_Station_6(46): route cost 19 to Junction_8(21), battery needed 27 of 29
+[t=105] ROUTE: robot 9 route: 46-39-33-34-27-28-21
+[t=106] REPORTED: request 38 (SUPPLY, urgency 5, 6 work steps) at Junction_14(39) -> PENDING
+[t=106] ENTER: robot 9 (TRAVELLING) enters connection 73: Charging_Station_6(46) -> Junction_14(39), cost 2
+[t=106] ENTER: robot 11 (TRAVELLING) enters connection 25: Junction_7(20) -> Hospital_1(13), cost 2
+[t=106] ASSIGN: request 38 (SUPPLY, urgency 5) -> robot 6 (SUPPLY, specialist) at Building_13(30): route cost 6 to Junction_14(39), battery needed 18 of 89
+[t=106] ROUTE: robot 6 route: 30-31-38-39
+[t=107] ENTER: robot 6 (TRAVELLING) enters connection 55: Building_13(30) -> Building_14(31), cost 3
+[t=107] ENTER: robot 10 (TRAVELLING) enters connection 48: Junction_11(27) -> Junction_10(26), cost 1
+[t=107] ARRIVE: robot 10 arrived at Junction_10(26); request 36 IN_PROGRESS (8 work steps)
+[t=108] CHARGE_START: robot 5 reached station Charging_Station_2(16) -> RECHARGING (battery 39/120)
+[t=108] ENTER: robot 8 (TRAVELLING) enters connection 113: Command_Center(32) -> Supply_Depot_2(38), cost 3
+[t=108] ENTER: robot 9 (TRAVELLING) enters connection 102: Junction_14(39) -> Building_15(33), cost 1
+[t=108] ENTER: robot 11 (TRAVELLING) enters connection 12: Hospital_1(13) -> Charging_Station_1(6), cost 9
+[t=108] COMPLETE: request 31 completed by robot 12 at Junction_17(43) (battery 59/110) -> robot AVAILABLE
+[t=109] COMPLETE: request 35 completed by robot 1 at Junction_4(9) (battery 21/100) -> robot AVAILABLE
+[t=109] COMPLETE: request 30 completed by robot 3 at Building_4(11) (battery 18/100) -> robot AVAILABLE
+[t=109] ENTER: robot 9 (TRAVELLING) enters connection 61: Building_15(33) -> Charging_Station_4(34), cost 3
+[t=109] CHARGE_GO: robot 1 (battery below 50%, battery 21/100) RETURNING to station Charging_Station_2(16), route cost 2: 9-16
+[t=109] CHARGE_GO: robot 3 (battery below 50%, battery 18/100) RETURNING to station Charging_Station_3(19), route cost 11: 11-5-13-20-19
+[t=110] EVENT: BLOCK connection 109 (Command_Center(32) - Building_16(40)) is now BLOCKED
+[t=110] ENTER: robot 1 (RETURNING) enters connection 17: Junction_4(9) -> Charging_Station_2(16), cost 2
+[t=110] ENTER: robot 3 (RETURNING) enters connection 101: Building_4(11) -> Junction_3(5), cost 3
+[t=110] ENTER: robot 6 (TRAVELLING) enters connection 58: Building_14(31) -> Supply_Depot_2(38), cost 2
+[t=111] CHARGE_START: robot 1 reached station Charging_Station_2(16) -> RECHARGING (battery 19/100)
+[t=111] ENTER: robot 8 (TRAVELLING) enters connection 71: Supply_Depot_2(38) -> Building_18(45), cost 2
+[t=112] ENTER: robot 6 (TRAVELLING) enters connection 70: Supply_Depot_2(38) -> Junction_14(39), cost 1
+[t=112] ARRIVE: robot 6 arrived at Junction_14(39); request 38 IN_PROGRESS (6 work steps)
+[t=112] ARRIVE: robot 8 arrived at Building_18(45); request 32 IN_PROGRESS (8 work steps)
+[t=112] ENTER: robot 9 (TRAVELLING) enters connection 51: Charging_Station_4(34) -> Junction_11(27), cost 3
+[t=113] ENTER: robot 3 (RETURNING) enters connection 106: Junction_3(5) -> Hospital_1(13), cost 4
+[t=115] ENTER: robot 9 (TRAVELLING) enters connection 50: Junction_11(27) -> Building_12(28), cost 8
+[t=115] COMPLETE: request 36 completed by robot 10 at Junction_10(26) (battery 20/110) -> robot AVAILABLE
+[t=115] CHARGE_GO: robot 10 (battery below 50%, battery 20/110) RETURNING to station Charging_Station_3(19), route cost 1: 26-19
+[t=116] ENTER: robot 10 (RETURNING) enters connection 36: Junction_10(26) -> Charging_Station_3(19), cost 1
+[t=116] CHARGE_START: robot 10 reached station Charging_Station_3(19) -> RECHARGING (battery 19/110)
+[t=117] ENTER: robot 3 (RETURNING) enters connection 25: Hospital_1(13) -> Junction_7(20), cost 2
+[t=117] ENTER: robot 11 (TRAVELLING) enters connection 11: Charging_Station_1(6) -> Building_2(7), cost 7
+[t=118] REPORTED: request 39 (MEDICAL, urgency 3, 7 work steps) at Building_12(28) -> PENDING
+[t=118] REPORTED: request 40 (SEARCH, urgency 4, 4 work steps) at Junction_17(43) -> PENDING
+[t=118] COMPLETE: request 38 completed by robot 6 at Junction_14(39) (battery 71/150) -> robot AVAILABLE
+[t=118] ASSIGN: request 40 (SEARCH, urgency 4) -> robot 12 (GENERAL) at Junction_17(43): route cost 0 to Junction_17(43), battery needed 8 of 59
+[t=118] ARRIVE: robot 12 is already at Junction_17(43); request 40 IN_PROGRESS (4 work steps)
+[t=118] CHARGE_STOP: robot 1 stops charging at Charging_Station_2(16) to take request 39 (battery kept: 54/100)
+[t=118] ASSIGN: request 39 (MEDICAL, urgency 3) -> robot 1 (MEDICAL, specialist) at Charging_Station_2(16): route cost 21 to Building_12(28), battery needed 35 of 54
+[t=118] ROUTE: robot 1 route: 16-17-25-26-27-28
+[t=118] CHARGE_GO: robot 6 (battery below 50%, battery 71/150) RETURNING to station Charging_Station_6(46), route cost 2: 39-46
+[t=119] ENTER: robot 1 (TRAVELLING) enters connection 29: Charging_Station_2(16) -> Building_7(17), cost 2
+[t=119] ENTER: robot 3 (RETURNING) enters connection 35: Junction_7(20) -> Charging_Station_3(19), cost 2
+[t=119] ENTER: robot 6 (RETURNING) enters connection 73: Junction_14(39) -> Charging_Station_6(46), cost 2
+[t=120] EVENT: ROBOT_ONLINE robot 2 is AVAILABLE at Hospital_1(13) with battery 50/100
+[t=120] CHARGE_START: robot 3 reached station Charging_Station_3(19) -> RECHARGING (battery 7/100)
+[t=120] CHARGE_START: robot 6 reached station Charging_Station_6(46) -> RECHARGING (battery 69/150)
+[t=120] COMPLETE: request 32 completed by robot 8 at Building_18(45) (battery 17/90) -> robot AVAILABLE
+[t=120] CHARGE_GO: robot 8 (battery below 50%, battery 17/90) RETURNING to station Charging_Station_6(46), route cost 5: 45-39-46
+[t=121] REPORTED: request 41 (MEDICAL, urgency 2, 8 work steps) at Building_7(17) -> PENDING
+[t=121] ENTER: robot 1 (TRAVELLING) enters connection 100: Building_7(17) -> Junction_9(25), cost 4
+[t=121] ENTER: robot 8 (RETURNING) enters connection 114: Building_18(45) -> Junction_14(39), cost 3
+[t=121] ASSIGN: request 41 (MEDICAL, urgency 2) -> robot 2 (MEDICAL, specialist) at Hospital_1(13): route cost 15 to Building_7(17), battery needed 31 of 50
+[t=121] ROUTE: robot 2 route: 13-20-19-26-25-17
+[t=122] REPORTED: request 42 (SUPPLY, urgency 2, 8 work steps) at Junction_15(41) -> PENDING
+[t=122] ENTER: robot 2 (TRAVELLING) enters connection 25: Hospital_1(13) -> Junction_7(20), cost 2
+[t=122] COMPLETE: request 40 completed by robot 12 at Junction_17(43) (battery 51/110) -> robot AVAILABLE
+[t=122] CHARGE_STOP: robot 6 stops charging at Charging_Station_6(46) to take request 42 (battery kept: 79/150)
+[t=122] ASSIGN: request 42 (SUPPLY, urgency 2) -> robot 6 (SUPPLY, specialist) at Charging_Station_6(46): route cost 5 to Junction_15(41), battery needed 21 of 79
+[t=122] ROUTE: robot 6 route: 46-47-41
+[t=122] CHARGE_GO: robot 12 (battery below 50%, battery 51/110) RETURNING to station Charging_Station_5(36), route cost 9: 43-36
+[t=123] ENTER: robot 6 (TRAVELLING) enters connection 85: Charging_Station_6(46) -> Junction_18(47), cost 2
+[t=123] ENTER: robot 9 (TRAVELLING) enters connection 39: Building_12(28) -> Junction_8(21), cost 2
+[t=123] ARRIVE: robot 11 arrived at Building_2(7); request 9 IN_PROGRESS (3 work steps)
+[t=123] ENTER: robot 12 (RETURNING) enters connection 67: Junction_17(43) -> Charging_Station_5(36), cost 9
+[t=124] ENTER: robot 2 (TRAVELLING) enters connection 35: Junction_7(20) -> Charging_Station_3(19), cost 2
+[t=124] ENTER: robot 8 (RETURNING) enters connection 73: Junction_14(39) -> Charging_Station_6(46), cost 2
+[t=124] ARRIVE: robot 9 arrived at Junction_8(21); request 37 IN_PROGRESS (4 work steps)
+[t=125] EVENT: STATION_DOWN Charging_Station_6(46): the charging station is out of service
+[t=125] REPORTED: request 43 (MEDICAL, urgency 3, 5 work steps) at Building_13(30) -> PENDING
+[t=125] ENTER: robot 1 (TRAVELLING) enters connection 46: Junction_9(25) -> Junction_10(26), cost 6
+[t=125] CHARGE_FULL: robot 5 fully charged at Charging_Station_2(16) (120/120) -> AVAILABLE
+[t=125] ENTER: robot 6 (TRAVELLING) enters connection 115: Junction_18(47) -> Junction_15(41), cost 3
+[t=125] CHARGE_GO: robot 8 (the station it reached is down, battery 12/90) RETURNING to station Charging_Station_4(34), route cost 6: 46-39-33-34
+[t=125] CHARGE_STOP: robot 3 stops charging at Charging_Station_3(19) to take request 43 (battery kept: 32/100)
+[t=125] ASSIGN: request 43 (MEDICAL, urgency 3) -> robot 3 (MEDICAL, specialist) at Charging_Station_3(19): route cost 14 to Building_13(30), battery needed 24 of 32
+[t=125] ROUTE: robot 3 route: 19-26-33-39-38-31-30
+[t=126] ENTER: robot 2 (TRAVELLING) enters connection 36: Charging_Station_3(19) -> Junction_10(26), cost 1
+[t=126] ENTER: robot 3 (TRAVELLING) enters connection 36: Charging_Station_3(19) -> Junction_10(26), cost 1
+[t=126] ENTER: robot 8 (RETURNING) enters connection 73: Charging_Station_6(46) -> Junction_14(39), cost 2
+[t=126] COMPLETE: request 9 completed by robot 11 at Building_2(7) (battery 30/110) -> robot AVAILABLE
+[t=126] CHARGE_GO: robot 11 (battery below 50%, battery 30/110) RETURNING to station Charging_Station_1(6), route cost 7: 7-6
+[t=127] ENTER: robot 2 (TRAVELLING) enters connection 46: Junction_10(26) -> Junction_9(25), cost 6
+[t=127] ENTER: robot 3 (TRAVELLING) enters connection 49: Junction_10(26) -> Building_15(33), cost 6
+[t=127] ARRIVE: robot 6 arrived at Junction_15(41); request 42 IN_PROGRESS (8 work steps)
+[t=127] ENTER: robot 11 (RETURNING) enters connection 11: Building_2(7) -> Charging_Station_1(6), cost 7
+[t=128] ENTER: robot 8 (RETURNING) enters connection 102: Junction_14(39) -> Building_15(33), cost 1
+[t=128] COMPLETE: request 37 completed by robot 9 at Junction_8(21) (battery 2/90) -> robot AVAILABLE
+[t=128] NO_STATION: robot 9 (battery below 50%, battery 2/90) at Junction_8(21) cannot reach any working charging station; stays AVAILABLE and retries every step
+[t=129] ENTER: robot 8 (RETURNING) enters connection 61: Building_15(33) -> Charging_Station_4(34), cost 3
+[t=130] EVENT: UNBLOCK connection 28 (Building_6(15) - Building_9(22)) is now OPEN
+[t=131] REPORTED: request 44 (SEARCH, urgency 4, 3 work steps) at Building_20(52) -> PENDING
+[t=131] ENTER: robot 1 (TRAVELLING) enters connection 48: Junction_10(26) -> Junction_11(27), cost 1
+[t=131] CHARGE_START: robot 8 reached station Charging_Station_4(34) -> RECHARGING (battery 6/90)
+[t=131] CHARGE_START: robot 12 reached station Charging_Station_5(36) -> RECHARGING (battery 42/110)
+[t=131] CHARGE_STOP: robot 12 stops charging at Charging_Station_5(36) to take request 44 (battery kept: 42/110)
+[t=131] ASSIGN: request 44 (SEARCH, urgency 4) -> robot 12 (GENERAL) at Charging_Station_5(36): route cost 15 to Building_20(52), battery needed 21 of 42
+[t=131] ROUTE: robot 12 route: 36-37-38-45-52
+[t=132] REPORTED: request 45 (SUPPLY, urgency 4, 7 work steps) at Building_5(14) -> PENDING
+[t=132] ENTER: robot 1 (TRAVELLING) enters connection 50: Junction_11(27) -> Building_12(28), cost 8
+[t=132] ENTER: robot 12 (TRAVELLING) enters connection 66: Charging_Station_5(36) -> Junction_13(37), cost 3
+[t=132] ASSIGN: request 45 (SUPPLY, urgency 4) -> robot 7 (SUPPLY, specialist) at Building_6(15): route cost 27 to Building_5(14), battery needed 41 of 82
+[t=132] ROUTE: robot 7 route: 15-22-16-17-25-26-19-20-14
+[t=133] ENTER: robot 2 (TRAVELLING) enters connection 100: Junction_9(25) -> Building_7(17), cost 4
+[t=133] ENTER: robot 3 (TRAVELLING) enters connection 102: Building_15(33) -> Junction_14(39), cost 1
+[t=133] ENTER: robot 7 (TRAVELLING) enters connection 28: Building_6(15) -> Building_9(22), cost 6
+[t=133] CHARGE_START: robot 11 reached station Charging_Station_1(6) -> RECHARGING (battery 23/110)
+[t=134] REPORTED: request 46 (SEARCH, urgency 2, 5 work steps) at Building_19(50) -> PENDING
+[t=134] REPORTED: request 47 (SUPPLY, urgency 3, 8 work steps) at Building_11(24) -> PENDING
+[t=134] ENTER: robot 3 (TRAVELLING) enters connection 70: Junction_14(39) -> Supply_Depot_2(38), cost 1
+[t=134] CHARGE_STOP: robot 10 stops charging at Charging_Station_3(19) to take request 47 (battery kept: 109/110)
+[t=134] ASSIGN: request 47 (SUPPLY, urgency 3) -> robot 10 (GENERAL) at Charging_Station_3(19): route cost 14 to Building_11(24), battery needed 30 of 109
+[t=134] ROUTE: robot 10 route: 19-26-25-17-24
+[t=135] ENTER: robot 3 (TRAVELLING) enters connection 58: Supply_Depot_2(38) -> Building_14(31), cost 2
+[t=135] COMPLETE: request 42 completed by robot 6 at Junction_15(41) (battery 58/150) -> robot AVAILABLE
+[t=135] ENTER: robot 10 (TRAVELLING) enters connection 36: Charging_Station_3(19) -> Junction_10(26), cost 1
+[t=135] ENTER: robot 12 (TRAVELLING) enters connection 68: Junction_13(37) -> Supply_Depot_2(38), cost 4
+[t=135] CHARGE_GO: robot 6 (battery below 50%, battery 58/150) RETURNING to station Charging_Station_4(34), route cost 6: 41-48-49-42-34
+[t=136] ARRIVE: robot 2 arrived at Building_7(17); request 41 IN_PROGRESS (8 work steps)
+[t=136] ENTER: robot 6 (RETURNING) enters connection 77: Junction_15(41) -> Hospital_3(48), cost 1
+[t=136] ENTER: robot 10 (TRAVELLING) enters connection 46: Junction_10(26) -> Junction_9(25), cost 6
+[t=137] ENTER: robot 3 (TRAVELLING) enters connection 55: Building_14(31) -> Building_13(30), cost 3
+[t=137] ENTER: robot 6 (RETURNING) enters connection 89: Hospital_3(48) -> Junction_19(49), cost 3
+[t=137] CHARGE_STOP: robot 8 stops charging at Charging_Station_4(34) to take request 46 (battery kept: 36/90)
+[t=137] ASSIGN: request 46 (SEARCH, urgency 2) -> robot 8 (SEARCH, specialist) at Charging_Station_4(34): route cost 26 to Building_19(50), battery needed 36 of 36
+[t=137] ROUTE: robot 8 route: 34-33-39-45-52-51-50
+[t=138] ENTER: robot 8 (TRAVELLING) enters connection 61: Charging_Station_4(34) -> Building_15(33), cost 3
+[t=139] ARRIVE: robot 1 arrived at Building_12(28); request 39 IN_PROGRESS (7 work steps)
+[t=139] ARRIVE: robot 3 arrived at Building_13(30); request 43 IN_PROGRESS (5 work steps)
+[t=139] ENTER: robot 7 (TRAVELLING) enters connection 99: Building_9(22) -> Charging_Station_2(16), cost 1
+[t=139] ENTER: robot 12 (TRAVELLING) enters connection 71: Supply_Depot_2(38) -> Building_18(45), cost 2
+[t=140] EVENT: ROBOT_OFFLINE robot 7 (was TRAVELLING at Charging_Station_2(16), battery 75/150)
+[t=140] TASK_RETURN: request 45 returns to PENDING (reassignment 1): its robot went offline
+[t=140] ENTER: robot 6 (RETURNING) enters connection 78: Junction_19(49) -> Junction_16(42), cost 1
+[t=140] CHARGE_STOP: robot 11 stops charging at Charging_Station_1(6) to take request 45 (battery kept: 58/110)
+[t=140] ASSIGN: request 45 (SUPPLY, urgency 4) -> robot 11 (GENERAL) at Charging_Station_1(6): route cost 16 to Building_5(14), battery needed 30 of 58
+[t=140] ROUTE: robot 11 route: 6-13-20-14
+[t=141] REPORTED: request 48 (FIRE, urgency 3, 4 work steps) at Building_4(11) -> PENDING
+[t=141] ENTER: robot 6 (RETURNING) enters connection 108: Junction_16(42) -> Charging_Station_4(34), cost 1
+[t=141] CHARGE_START: robot 6 reached station Charging_Station_4(34) -> RECHARGING (battery 52/150)
+[t=141] ENTER: robot 8 (TRAVELLING) enters connection 102: Building_15(33) -> Junction_14(39), cost 1
+[t=141] ENTER: robot 11 (TRAVELLING) enters connection 12: Charging_Station_1(6) -> Hospital_1(13), cost 9
+[t=141] ENTER: robot 12 (TRAVELLING) enters connection 84: Building_18(45) -> Building_20(52), cost 6
+[t=141] ASSIGN: request 48 (FIRE, urgency 3) -> robot 5 (FIRE, specialist) at Charging_Station_2(16): route cost 15 to Building_4(11), battery needed 23 of 120
+[t=141] ROUTE: robot 5 route: 16-17-25-18-11
+[t=142] REPORTED: request 49 (FIRE, urgency 3, 3 work steps) at Building_16(40) -> PENDING
+[t=142] ENTER: robot 5 (TRAVELLING) enters connection 29: Charging_Station_2(16) -> Building_7(17), cost 2
+[t=142] ENTER: robot 8 (TRAVELLING) enters connection 114: Junction_14(39) -> Building_18(45), cost 3
+[t=142] ENTER: robot 10 (TRAVELLING) enters connection 100: Junction_9(25) -> Building_7(17), cost 4
+[t=142] ASSIGN: request 49 (FIRE, urgency 3) -> robot 4 (FIRE, specialist) at Charging_Station_4(34): route cost 7 to Building_16(40), battery needed 13 of 120
+[t=142] ROUTE: robot 4 route: 34-42-49-48-41-40
+[t=143] ENTER: robot 4 (TRAVELLING) enters connection 108: Charging_Station_4(34) -> Junction_16(42), cost 1
+[t=144] REPORTED: request 50 (MEDICAL, urgency 3, 3 work steps) at Junction_18(47) -> PENDING
+[t=144] COMPLETE: request 41 completed by robot 2 at Building_7(17) (battery 19/100) -> robot AVAILABLE
+[t=144] COMPLETE: request 43 completed by robot 3 at Building_13(30) (battery 8/100) -> robot AVAILABLE
+[t=144] ENTER: robot 4 (TRAVELLING) enters connection 78: Junction_16(42) -> Junction_19(49), cost 1
+[t=144] ENTER: robot 5 (TRAVELLING) enters connection 100: Building_7(17) -> Junction_9(25), cost 4
+[t=144] CHARGE_GO: robot 2 (battery below 50%, battery 19/100) RETURNING to station Charging_Station_2(16), route cost 2: 17-16
+[t=144] CHARGE_GO: robot 3 (battery below 50%, battery 8/100) RETURNING to station Charging_Station_2(16), route cost 5: 30-23-16
+[t=145] ENTER: robot 2 (RETURNING) enters connection 29: Building_7(17) -> Charging_Station_2(16), cost 2
+[t=145] ENTER: robot 3 (RETURNING) enters connection 43: Building_13(30) -> Building_10(23), cost 1
+[t=145] ENTER: robot 4 (TRAVELLING) enters connection 89: Junction_19(49) -> Hospital_3(48), cost 3
+[t=145] ENTER: robot 8 (TRAVELLING) enters connection 84: Building_18(45) -> Building_20(52), cost 6
+[t=146] COMPLETE: request 39 completed by robot 1 at Building_12(28) (battery 19/100) -> robot AVAILABLE
+[t=146] CHARGE_START: robot 2 reached station Charging_Station_2(16) -> RECHARGING (battery 17/100)
+[t=146] ENTER: robot 3 (RETURNING) enters connection 30: Building_10(23) -> Charging_Station_2(16), cost 4
+[t=146] ENTER: robot 10 (TRAVELLING) enters connection 32: Building_7(17) -> Building_11(24), cost 3
+[t=146] ARRIVE: robot 12 arrived at Building_20(52); request 44 IN_PROGRESS (3 work steps)
+[t=146] CHARGE_GO: robot 1 (battery below 50%, battery 19/100) RETURNING to station Charging_Station_3(19), route cost 10: 28-27-26-19
+[t=147] ENTER: robot 1 (RETURNING) enters connection 50: Building_12(28) -> Junction_11(27), cost 8
+[t=147] CHARGE_STOP: robot 2 stops charging at Charging_Station_2(16) to take request 50 (battery kept: 22/100)
+[t=147] ASSIGN: request 50 (MEDICAL, urgency 3) -> robot 2 (MEDICAL, specialist) at Charging_Station_2(16): route cost 15 to Junction_18(47), battery needed 21 of 22
+[t=147] ROUTE: robot 2 route: 16-23-30-31-38-39-46-47
+[t=148] ENTER: robot 2 (TRAVELLING) enters connection 30: Charging_Station_2(16) -> Building_10(23), cost 4
+[t=148] ENTER: robot 4 (TRAVELLING) enters connection 77: Hospital_3(48) -> Junction_15(41), cost 1
+[t=148] ENTER: robot 5 (TRAVELLING) enters connection 34: Junction_9(25) -> Building_8(18), cost 1
+[t=148] ARRIVE: robot 10 arrived at Building_11(24); request 47 IN_PROGRESS (8 work steps)
+[t=149] REPORTED: request 51 (MEDICAL, urgency 2, 6 work steps) at Building_12(28) -> PENDING
+[t=149] CHARGE_START: robot 3 reached station Charging_Station_2(16) -> RECHARGING (battery 3/100)
+[t=149] ENTER: robot 4 (TRAVELLING) enters connection 74: Junction_15(41) -> Building_16(40), cost 1
+[t=149] ARRIVE: robot 4 arrived at Building_16(40); request 49 IN_PROGRESS (3 work steps)
+[t=149] ENTER: robot 5 (TRAVELLING) enters connection 21: Building_8(18) -> Building_4(11), cost 8
+[t=149] COMPLETE: request 44 completed by robot 12 at Building_20(52) (battery 21/110) -> robot AVAILABLE
+[t=149] CHARGE_GO: robot 12 (battery below 50%, battery 21/110) RETURNING to station Charging_Station_7(51), route cost 6: 52-51
+[t=150] EVENT: BLOCK connection 9 (Junction_3(5) - Charging_Station_1(6)) is now BLOCKED
+[t=150] ENTER: robot 11 (TRAVELLING) enters connection 25: Hospital_1(13) -> Junction_7(20), cost 2
+[t=150] ENTER: robot 12 (RETURNING) enters connection 93: Building_20(52) -> Charging_Station_7(51), cost 6
+[t=151] ENTER: robot 8 (TRAVELLING) enters connection 93: Building_20(52) -> Charging_Station_7(51), cost 6
+[t=152] REPORTED: request 52 (SEARCH, urgency 3, 4 work steps) at Building_4(11) -> PENDING
+[t=152] ENTER: robot 2 (TRAVELLING) enters connection 43: Building_10(23) -> Building_13(30), cost 1
+[t=152] COMPLETE: request 49 completed by robot 4 at Building_16(40) (battery 107/120) -> robot AVAILABLE
+[t=152] ENTER: robot 11 (TRAVELLING) enters connection 117: Junction_7(20) -> Building_5(14), cost 5
+[t=153] ENTER: robot 2 (TRAVELLING) enters connection 55: Building_13(30) -> Building_14(31), cost 3
+[t=155] ENTER: robot 1 (RETURNING) enters connection 48: Junction_11(27) -> Junction_10(26), cost 1
+[t=155] CHARGE_START: robot 12 reached station Charging_Station_7(51) -> RECHARGING (battery 15/110)
+[t=155] CHARGE_STOP: robot 3 stops charging at Charging_Station_2(16) to take request 51 (battery kept: 33/100)
+[t=155] ASSIGN: request 51 (MEDICAL, urgency 2) -> robot 3 (MEDICAL, specialist) at Charging_Station_2(16): route cost 21 to Building_12(28), battery needed 33 of 33
+[t=155] ROUTE: robot 3 route: 16-17-25-26-27-28
+[t=156] ENTER: robot 1 (RETURNING) enters connection 36: Junction_10(26) -> Charging_Station_3(19), cost 1
+[t=156] CHARGE_START: robot 1 reached station Charging_Station_3(19) -> RECHARGING (battery 9/100)
+[t=156] ENTER: robot 2 (TRAVELLING) enters connection 58: Building_14(31) -> Supply_Depot_2(38), cost 2
+[t=156] ENTER: robot 3 (TRAVELLING) enters connection 29: Charging_Station_2(16) -> Building_7(17), cost 2
+[t=156] ARRIVE: robot 5 arrived at Building_4(11); request 48 IN_PROGRESS (4 work steps)
+[t=156] COMPLETE: request 47 completed by robot 10 at Building_11(24) (battery 79/110) -> robot AVAILABLE
+[t=156] ARRIVE: robot 11 arrived at Building_5(14); request 45 IN_PROGRESS (7 work steps)
+[t=156] ASSIGN: request 52 (SEARCH, urgency 3) -> robot 10 (GENERAL) at Building_11(24): route cost 16 to Building_4(11), battery needed 24 of 79
+[t=156] ROUTE: robot 10 route: 24-17-25-18-11
+[t=157] ENTER: robot 8 (TRAVELLING) enters connection 92: Charging_Station_7(51) -> Building_19(50), cost 7
+[t=157] ENTER: robot 10 (TRAVELLING) enters connection 32: Building_11(24) -> Building_7(17), cost 3
+[t=158] ENTER: robot 2 (TRAVELLING) enters connection 70: Supply_Depot_2(38) -> Junction_14(39), cost 1
+[t=158] ENTER: robot 3 (TRAVELLING) enters connection 100: Building_7(17) -> Junction_9(25), cost 4
+[t=159] ENTER: robot 2 (TRAVELLING) enters connection 73: Junction_14(39) -> Charging_Station_6(46), cost 2
+[t=160] EVENT: UNBLOCK connection 109 (Command_Center(32) - Building_16(40)) is now OPEN
+[t=160] COMPLETE: request 48 completed by robot 5 at Building_4(11) (battery 97/120) -> robot AVAILABLE
+[t=160] ENTER: robot 10 (TRAVELLING) enters connection 100: Building_7(17) -> Junction_9(25), cost 4
+[t=161] REPORTED: request 53 (SEARCH, urgency 4, 7 work steps) at Building_19(50) -> PENDING
+[t=161] REPORTED: request 54 (SEARCH, urgency 4, 2 work steps) at Junction_12(35) -> PENDING
+[t=161] REPORTED: request 55 (SEARCH, urgency 3, 7 work steps) at Junction_19(49) -> PENDING
+[t=161] ENTER: robot 2 (TRAVELLING) enters connection 85: Charging_Station_6(46) -> Junction_18(47), cost 2
+[t=161] CHARGE_FULL: robot 6 fully charged at Charging_Station_4(34) (150/150) -> AVAILABLE
+[t=161] CHARGE_STOP: robot 12 stops charging at Charging_Station_7(51) to take request 53 (battery kept: 45/110)
+[t=161] ASSIGN: request 53 (SEARCH, urgency 4) -> robot 12 (GENERAL) at Charging_Station_7(51): route cost 7 to Building_19(50), battery needed 21 of 45
+[t=161] ROUTE: robot 12 route: 51-50
+[t=162] ARRIVE: robot 2 arrived at Junction_18(47); request 50 IN_PROGRESS (3 work steps)
+[t=162] ENTER: robot 3 (TRAVELLING) enters connection 46: Junction_9(25) -> Junction_10(26), cost 6
+[t=162] ENTER: robot 12 (TRAVELLING) enters connection 92: Charging_Station_7(51) -> Building_19(50), cost 7
+[t=163] REPORTED: request 56 (FIRE, urgency 3, 2 work steps) at Junction_13(37) -> PENDING
+[t=163] ARRIVE: robot 8 arrived at Building_19(50); request 46 IN_PROGRESS (5 work steps)
+[t=163] COMPLETE: request 45 completed by robot 11 at Building_5(14) (battery 28/110) -> robot AVAILABLE
+[t=163] ASSIGN: request 54 (SEARCH, urgency 4) -> robot 11 (GENERAL) at Building_5(14): route cost 16 to Junction_12(35), battery needed 20 of 28
+[t=163] ROUTE: robot 11 route: 14-21-28-35
+[t=163] ASSIGN: request 56 (FIRE, urgency 3) -> robot 4 (FIRE, specialist) at Building_16(40): route cost 10 to Junction_13(37), battery needed 14 of 107
+[t=163] ROUTE: robot 4 route: 40-32-38-37
+[t=164] REPORTED: request 57 (SUPPLY, urgency 5, 6 work steps) at Junction_17(43) -> PENDING
+[t=164] REPORTED: request 58 (MEDICAL, urgency 4, 4 work steps) at Junction_7(20) -> PENDING
+[t=164] ENTER: robot 4 (TRAVELLING) enters connection 109: Building_16(40) -> Command_Center(32), cost 3
+[t=164] ENTER: robot 10 (TRAVELLING) enters connection 34: Junction_9(25) -> Building_8(18), cost 1
+[t=164] ENTER: robot 11 (TRAVELLING) enters connection 26: Building_5(14) -> Junction_8(21), cost 5
+[t=164] ASSIGN: request 57 (SUPPLY, urgency 5) -> robot 6 (SUPPLY, specialist) at Charging_Station_4(34): route cost 21 to Junction_17(43), battery needed 33 of 150
+[t=164] ROUTE: robot 6 route: 34-33-39-38-37-36-43
+[t=164] CHARGE_STOP: robot 1 stops charging at Charging_Station_3(19) to take request 58 (battery kept: 49/100)
+[t=164] ASSIGN: request 58 (MEDICAL, urgency 4) -> robot 1 (MEDICAL, specialist) at Charging_Station_3(19): route cost 2 to Junction_7(20), battery needed 10 of 49
+[t=164] ROUTE: robot 1 route: 19-20
+[t=165] ENTER: robot 1 (TRAVELLING) enters connection 35: Charging_Station_3(19) -> Junction_7(20), cost 2
+[t=165] COMPLETE: request 50 completed by robot 2 at Junction_18(47) (battery 1/100) -> robot AVAILABLE
+[t=165] ENTER: robot 6 (TRAVELLING) enters connection 61: Charging_Station_4(34) -> Building_15(33), cost 3
+[t=165] ENTER: robot 10 (TRAVELLING) enters connection 21: Building_8(18) -> Building_4(11), cost 8
+[t=165] NO_STATION: robot 2 (battery below 50%, battery 1/100) at Junction_18(47) cannot reach any working charging station; stays AVAILABLE and retries every step
+[t=166] ARRIVE: robot 1 arrived at Junction_7(20); request 58 IN_PROGRESS (4 work steps)
+[t=167] REPORTED: request 59 (MEDICAL, urgency 1, 5 work steps) at Building_12(28) -> PENDING
+[t=167] ENTER: robot 4 (TRAVELLING) enters connection 113: Command_Center(32) -> Supply_Depot_2(38), cost 3
+[t=168] ENTER: robot 3 (TRAVELLING) enters connection 48: Junction_10(26) -> Junction_11(27), cost 1
+[t=168] ENTER: robot 6 (TRAVELLING) enters connection 102: Building_15(33) -> Junction_14(39), cost 1
+[t=168] COMPLETE: request 46 completed by robot 8 at Building_19(50) (battery 0/90) -> robot AVAILABLE
+[t=168] ARRIVE: robot 12 arrived at Building_19(50); request 53 IN_PROGRESS (7 work steps)
+[t=168] NO_STATION: robot 8 (battery below 50%, battery 0/90) at Building_19(50) cannot reach any working charging station; stays AVAILABLE and retries every step
+[t=169] REPORTED: request 60 (SEARCH, urgency 1, 4 work steps) at Building_7(17) -> PENDING
+[t=169] ENTER: robot 3 (TRAVELLING) enters connection 50: Junction_11(27) -> Building_12(28), cost 8
+[t=169] ENTER: robot 6 (TRAVELLING) enters connection 70: Junction_14(39) -> Supply_Depot_2(38), cost 1
+[t=169] ENTER: robot 11 (TRAVELLING) enters connection 39: Junction_8(21) -> Building_12(28), cost 2
+[t=170] COMPLETE: request 58 completed by robot 1 at Junction_7(20) (battery 39/100) -> robot AVAILABLE
+[t=170] ENTER: robot 4 (TRAVELLING) enters connection 68: Supply_Depot_2(38) -> Junction_13(37), cost 4
+[t=170] ENTER: robot 6 (TRAVELLING) enters connection 68: Supply_Depot_2(38) -> Junction_13(37), cost 4
+[t=170] ASSIGN: request 59 (MEDICAL, urgency 1) -> robot 1 (MEDICAL, specialist) at Junction_7(20): route cost 10 to Building_12(28), battery needed 20 of 39
+[t=170] ROUTE: robot 1 route: 20-21-28
+[t=171] ENTER: robot 1 (TRAVELLING) enters connection 37: Junction_7(20) -> Junction_8(21), cost 8
+[t=171] ENTER: robot 11 (TRAVELLING) enters connection 52: Building_12(28) -> Junction_12(35), cost 9
+[t=172] ARRIVE: robot 10 arrived at Building_4(11); request 52 IN_PROGRESS (4 work steps)
+[t=173] ARRIVE: robot 4 arrived at Junction_13(37); request 56 IN_PROGRESS (2 work steps)
+[t=174] ENTER: robot 6 (TRAVELLING) enters connection 66: Junction_13(37) -> Charging_Station_5(36), cost 3
+[t=175] EVENT: STATION_UP Charging_Station_6(46): the charging station is working again
+[t=175] COMPLETE: request 56 completed by robot 4 at Junction_13(37) (battery 93/120) -> robot AVAILABLE
+[t=175] COMPLETE: request 53 completed by robot 12 at Building_19(50) (battery 24/110) -> robot AVAILABLE
+[t=175] CHARGE_GO: robot 12 (battery below 50%, battery 24/110) RETURNING to station Charging_Station_7(51), route cost 7: 50-51
+[t=176] ARRIVE: robot 3 arrived at Building_12(28); request 51 IN_PROGRESS (6 work steps)
+[t=176] COMPLETE: request 52 completed by robot 10 at Building_4(11) (battery 55/110) -> robot AVAILABLE
+[t=176] ENTER: robot 12 (RETURNING) enters connection 92: Building_19(50) -> Charging_Station_7(51), cost 7
+[t=176] ASSIGN: request 55 (SEARCH, urgency 3) -> robot 10 (GENERAL) at Building_4(11): route cost 18 to Junction_19(49), battery needed 32 of 55
+[t=176] ROUTE: robot 10 route: 11-5-13-20-19-26-27-34-42-49
+[t=177] ENTER: robot 6 (TRAVELLING) enters connection 67: Charging_Station_5(36) -> Junction_17(43), cost 9
+[t=177] ENTER: robot 10 (TRAVELLING) enters connection 101: Building_4(11) -> Junction_3(5), cost 3
+[t=179] ENTER: robot 1 (TRAVELLING) enters connection 39: Junction_8(21) -> Building_12(28), cost 2
+[t=179] ARRIVE: robot 11 arrived at Junction_12(35); request 54 IN_PROGRESS (2 work steps)
+[t=180] ARRIVE: robot 1 arrived at Building_12(28); request 59 IN_PROGRESS (5 work steps)
+[t=180] ENTER: robot 10 (TRAVELLING) enters connection 106: Junction_3(5) -> Hospital_1(13), cost 4
+[t=181] COMPLETE: request 54 completed by robot 11 at Junction_12(35) (battery 8/110) -> robot AVAILABLE
+[t=181] CHARGE_GO: robot 11 (battery below 50%, battery 8/110) RETURNING to station Charging_Station_4(34), route cost 8: 35-42-34
+[t=182] COMPLETE: request 51 completed by robot 3 at Building_12(28) (battery 0/100) -> robot AVAILABLE
+[t=182] ENTER: robot 11 (RETURNING) enters connection 65: Junction_12(35) -> Junction_16(42), cost 7
+[t=182] CHARGE_START: robot 12 reached station Charging_Station_7(51) -> RECHARGING (battery 17/110)
+[t=182] NO_STATION: robot 3 (battery below 50%, battery 0/100) at Building_12(28) cannot reach any working charging station; stays AVAILABLE and retries every step
+[t=184] ENTER: robot 10 (TRAVELLING) enters connection 25: Hospital_1(13) -> Junction_7(20), cost 2
+[t=185] COMPLETE: request 59 completed by robot 1 at Building_12(28) (battery 19/100) -> robot AVAILABLE
+[t=185] ARRIVE: robot 6 arrived at Junction_17(43); request 57 IN_PROGRESS (6 work steps)
+[t=185] CHARGE_STOP: robot 12 stops charging at Charging_Station_7(51) to take request 60 (battery kept: 32/110)
+[t=185] ASSIGN: request 60 (SEARCH, urgency 1) -> robot 12 (GENERAL) at Charging_Station_7(51): route cost 24 to Building_7(17), battery needed 32 of 32
+[t=185] ROUTE: robot 12 route: 51-52-45-38-32-25-17
+[t=185] CHARGE_GO: robot 1 (battery below 50%, battery 19/100) RETURNING to station Charging_Station_3(19), route cost 10: 28-27-26-19
+[t=186] ENTER: robot 1 (RETURNING) enters connection 50: Building_12(28) -> Junction_11(27), cost 8
+[t=186] ENTER: robot 10 (TRAVELLING) enters connection 35: Junction_7(20) -> Charging_Station_3(19), cost 2
+[t=186] ENTER: robot 12 (TRAVELLING) enters connection 93: Charging_Station_7(51) -> Building_20(52), cost 6
+[t=188] ENTER: robot 10 (TRAVELLING) enters connection 36: Charging_Station_3(19) -> Junction_10(26), cost 1
+[t=189] ENTER: robot 10 (TRAVELLING) enters connection 48: Junction_10(26) -> Junction_11(27), cost 1
+[t=189] ENTER: robot 11 (RETURNING) enters connection 108: Junction_16(42) -> Charging_Station_4(34), cost 1
+[t=189] CHARGE_START: robot 11 reached station Charging_Station_4(34) -> RECHARGING (battery 0/110)
+[t=190] EVENT: ROBOT_ONLINE robot 7 is AVAILABLE at Charging_Station_2(16) with battery 75/150
+[t=190] ENTER: robot 10 (TRAVELLING) enters connection 51: Junction_11(27) -> Charging_Station_4(34), cost 3
+[t=191] COMPLETE: request 57 completed by robot 6 at Junction_17(43) (battery 117/150) -> robot AVAILABLE
+[t=192] ENTER: robot 12 (TRAVELLING) enters connection 84: Building_20(52) -> Building_18(45), cost 6
+[t=193] ENTER: robot 10 (TRAVELLING) enters connection 108: Charging_Station_4(34) -> Junction_16(42), cost 1
+[t=194] ENTER: robot 1 (RETURNING) enters connection 48: Junction_11(27) -> Junction_10(26), cost 1
+[t=194] ENTER: robot 10 (TRAVELLING) enters connection 78: Junction_16(42) -> Junction_19(49), cost 1
+[t=194] ARRIVE: robot 10 arrived at Junction_19(49); request 55 IN_PROGRESS (7 work steps)
+[t=195] ENTER: robot 1 (RETURNING) enters connection 36: Junction_10(26) -> Charging_Station_3(19), cost 1
+[t=195] CHARGE_START: robot 1 reached station Charging_Station_3(19) -> RECHARGING (battery 9/100)
+[t=198] ENTER: robot 12 (TRAVELLING) enters connection 71: Building_18(45) -> Supply_Depot_2(38), cost 2
+[t=200] ENTER: robot 12 (TRAVELLING) enters connection 113: Supply_Depot_2(38) -> Command_Center(32), cost 3
+[t=201] COMPLETE: request 55 completed by robot 10 at Junction_19(49) (battery 23/110) -> robot AVAILABLE
+[t=201] CHARGE_GO: robot 10 (battery below 50%, battery 23/110) RETURNING to station Charging_Station_4(34), route cost 2: 49-42-34
+[t=202] ENTER: robot 10 (RETURNING) enters connection 78: Junction_19(49) -> Junction_16(42), cost 1
+[t=203] ENTER: robot 10 (RETURNING) enters connection 108: Junction_16(42) -> Charging_Station_4(34), cost 1
+[t=203] CHARGE_START: robot 10 reached station Charging_Station_4(34) -> RECHARGING (battery 21/110)
+[t=203] ENTER: robot 12 (TRAVELLING) enters connection 47: Command_Center(32) -> Junction_9(25), cost 3
+[t=206] ENTER: robot 12 (TRAVELLING) enters connection 100: Junction_9(25) -> Building_7(17), cost 4
+[t=209] ARRIVE: robot 12 arrived at Building_7(17); request 60 IN_PROGRESS (4 work steps)
+[t=210] EVENT: UNBLOCK connection 9 (Junction_3(5) - Charging_Station_1(6)) is now OPEN
+[t=211] CHARGE_FULL: robot 11 fully charged at Charging_Station_4(34) (110/110) -> AVAILABLE
+[t=213] COMPLETE: request 60 completed by robot 12 at Building_7(17) (battery 0/110) -> robot AVAILABLE
+[t=213] NO_STATION: robot 12 (battery below 50%, battery 0/110) at Building_7(17) cannot reach any working charging station; stays AVAILABLE and retries every step
+[t=214] CHARGE_FULL: robot 1 fully charged at Charging_Station_3(19) (100/100) -> AVAILABLE
+[t=221] CHARGE_FULL: robot 10 fully charged at Charging_Station_4(34) (110/110) -> AVAILABLE
+[end] simulation stopped: the step count reached max_steps = 250
+
+========== FINAL STATISTICS ==========
+Scenario: minimum_working_1
+Steps simulated: 250 (the simulation ends when the step count reaches max_steps)
+
+REQUESTS
+  Total requests: 60
+  Completed: 60
+  Failed: 0
+  Unresolved at the end: 0 (PENDING 0, ASSIGNED 0, IN_PROGRESS 0)
+  Never released (report_time >= max_steps): 0
+  Reassignments: 2
+  Average wait, report -> first assignment: 1.71667 steps
+  Average time, report -> completed: 20.75 steps
+
+ROBOTS
+  Robot 1 (MEDICAL): AVAILABLE at location 19, battery 100/100, tasks completed 7, travel cost 90, battery used for travel 90, for work 76, recharged 166
+  Robot 2 (MEDICAL): AVAILABLE at location 47, battery 1/100, tasks completed 4, travel cost 62, battery used for travel 62, for work 42, recharged 5
+  Robot 3 (MEDICAL): AVAILABLE at location 28, battery 0/100, tasks completed 6, travel cost 91, battery used for travel 91, for work 54, recharged 65
+  Robot 4 (FIRE): AVAILABLE at location 37, battery 93/120, tasks completed 6, travel cost 60, battery used for travel 60, for work 52, recharged 85
+  Robot 5 (FIRE): AVAILABLE at location 11, battery 97/120, tasks completed 5, travel cost 64, battery used for travel 64, for work 40, recharged 81
+  Robot 6 (SUPPLY): AVAILABLE at location 43, battery 117/150, tasks completed 6, travel cost 114, battery used for travel 114, for work 62, recharged 173
+  Robot 7 (SUPPLY): AVAILABLE at location 16, battery 75/150, tasks completed 3, travel cost 51, battery used for travel 51, for work 24, recharged 0
+  Robot 8 (SEARCH): AVAILABLE at location 50, battery 0/90, tasks completed 3, travel cost 82, battery used for travel 82, for work 38, recharged 30
+  Robot 9 (SEARCH): AVAILABLE at location 21, battery 2/90, tasks completed 3, travel cost 39, battery used for travel 39, for work 36, recharged 5
+  Robot 10 (GENERAL): AVAILABLE at location 34, battery 110/110, tasks completed 6, travel cost 109, battery used for travel 109, for work 70, recharged 179
+  Robot 11 (GENERAL): AVAILABLE at location 34, battery 110/110, tasks completed 4, travel cost 117, battery used for travel 117, for work 28, recharged 145
+  Robot 12 (GENERAL): AVAILABLE at location 17, battery 0/110, tasks completed 7, travel cost 107, battery used for travel 107, for work 76, recharged 95
+
+TOTALS
+  Tasks completed: 60
+  Total travel cost: 986
+  Battery used for travel: 986
+  Battery used for work: 598
+  Battery used in total: 1584
+  Battery recharged: 1029
+  Trips to charging stations: 24
+  Reroutes: 0
+  Trips abandoned (no route or not enough battery): 0
+
+EVENTS
+  Scheduled: 20
+  Applied: 20
+  Ignored (changed nothing): 0
+  Not applied (time >= max_steps): 0
+  Rejected state changes: 0
+  Lines in the simulation record: 726
+
+FINAL REQUEST STATUSES
+  Request 1 (MEDICAL, urgency 1, reported t=0, location 17): COMPLETED by robot 2 at t=11
+  Request 2 (SEARCH, urgency 5, reported t=0, location 31): COMPLETED by robot 9 at t=12
+  Request 3 (SUPPLY, urgency 2, reported t=0, location 23): COMPLETED by robot 7 at t=13
+  Request 4 (SEARCH, urgency 1, reported t=2, location 10): COMPLETED by robot 8 at t=32
+  Request 5 (FIRE, urgency 5, reported t=3, location 20): COMPLETED by robot 4 at t=19
+  Request 6 (SUPPLY, urgency 1, reported t=5, location 50): COMPLETED by robot 6 at t=48
+  Request 7 (SEARCH, urgency 5, reported t=5, location 33): COMPLETED by robot 12 at t=18
+  Request 8 (SUPPLY, urgency 5, reported t=10, location 15): COMPLETED by robot 11 at t=39
+  Request 9 (MEDICAL, urgency 1, reported t=10, location 7): COMPLETED by robot 11 at t=126, reassigned 1 time(s)
+  Request 10 (MEDICAL, urgency 3, reported t=10, location 33): COMPLETED by robot 3 at t=23
+  Request 11 (SUPPLY, urgency 3, reported t=12, location 23): COMPLETED by robot 10 at t=34
+  Request 12 (SUPPLY, urgency 2, reported t=12, location 52): COMPLETED by robot 7 at t=30
+  Request 13 (MEDICAL, urgency 3, reported t=12, location 25): COMPLETED by robot 2 at t=22
+  Request 14 (FIRE, urgency 3, reported t=15, location 25): COMPLETED by robot 5 at t=24
+  Request 15 (MEDICAL, urgency 2, reported t=15, location 33): COMPLETED by robot 1 at t=33
+  Request 16 (FIRE, urgency 1, reported t=23, location 55): COMPLETED by robot 4 at t=46
+  Request 17 (FIRE, urgency 4, reported t=39, location 53): COMPLETED by robot 5 at t=57
+  Request 18 (MEDICAL, urgency 5, reported t=40, location 30): COMPLETED by robot 1 at t=50
+  Request 19 (MEDICAL, urgency 1, reported t=41, location 45): COMPLETED by robot 3 at t=48
+  Request 20 (FIRE, urgency 5, reported t=46, location 27): COMPLETED by robot 4 at t=60
+  Request 21 (SUPPLY, urgency 5, reported t=49, location 15): COMPLETED by robot 7 at t=75
+  Request 22 (FIRE, urgency 1, reported t=52, location 44): COMPLETED by robot 12 at t=73
+  Request 23 (SUPPLY, urgency 1, reported t=57, location 31): COMPLETED by robot 6 at t=77
+  Request 24 (FIRE, urgency 2, reported t=60, location 26): COMPLETED by robot 4 at t=67
+  Request 25 (SUPPLY, urgency 5, reported t=63, location 14): COMPLETED by robot 10 at t=91
+  Request 26 (FIRE, urgency 2, reported t=68, location 22): COMPLETED by robot 5 at t=90
+  Request 27 (MEDICAL, urgency 4, reported t=71, location 27): COMPLETED by robot 3 at t=83
+  Request 28 (MEDICAL, urgency 4, reported t=80, location 8): COMPLETED by robot 1 at t=96
+  Request 29 (SEARCH, urgency 3, reported t=82, location 54): COMPLETED by robot 9 at t=99
+  Request 30 (MEDICAL, urgency 3, reported t=88, location 11): COMPLETED by robot 3 at t=109
+  Request 31 (MEDICAL, urgency 1, reported t=88, location 43): COMPLETED by robot 12 at t=108
+  Request 32 (SEARCH, urgency 2, reported t=91, location 45): COMPLETED by robot 8 at t=120
+  Request 33 (FIRE, urgency 4, reported t=92, location 30): COMPLETED by robot 5 at t=103
+  Request 34 (SUPPLY, urgency 1, reported t=93, location 30): COMPLETED by robot 6 at t=103
+  Request 35 (MEDICAL, urgency 4, reported t=96, location 9): COMPLETED by robot 1 at t=109
+  Request 36 (MEDICAL, urgency 3, reported t=103, location 26): COMPLETED by robot 10 at t=115
+  Request 37 (SEARCH, urgency 2, reported t=105, location 21): COMPLETED by robot 9 at t=128
+  Request 38 (SUPPLY, urgency 5, reported t=106, location 39): COMPLETED by robot 6 at t=118
+  Request 39 (MEDICAL, urgency 3, reported t=118, location 28): COMPLETED by robot 1 at t=146
+  Request 40 (SEARCH, urgency 4, reported t=118, location 43): COMPLETED by robot 12 at t=122
+  Request 41 (MEDICAL, urgency 2, reported t=121, location 17): COMPLETED by robot 2 at t=144
+  Request 42 (SUPPLY, urgency 2, reported t=122, location 41): COMPLETED by robot 6 at t=135
+  Request 43 (MEDICAL, urgency 3, reported t=125, location 30): COMPLETED by robot 3 at t=144
+  Request 44 (SEARCH, urgency 4, reported t=131, location 52): COMPLETED by robot 12 at t=149
+  Request 45 (SUPPLY, urgency 4, reported t=132, location 14): COMPLETED by robot 11 at t=163, reassigned 1 time(s)
+  Request 46 (SEARCH, urgency 2, reported t=134, location 50): COMPLETED by robot 8 at t=168
+  Request 47 (SUPPLY, urgency 3, reported t=134, location 24): COMPLETED by robot 10 at t=156
+  Request 48 (FIRE, urgency 3, reported t=141, location 11): COMPLETED by robot 5 at t=160
+  Request 49 (FIRE, urgency 3, reported t=142, location 40): COMPLETED by robot 4 at t=152
+  Request 50 (MEDICAL, urgency 3, reported t=144, location 47): COMPLETED by robot 2 at t=165
+  Request 51 (MEDICAL, urgency 2, reported t=149, location 28): COMPLETED by robot 3 at t=182
+  Request 52 (SEARCH, urgency 3, reported t=152, location 11): COMPLETED by robot 10 at t=176
+  Request 53 (SEARCH, urgency 4, reported t=161, location 50): COMPLETED by robot 12 at t=175
+  Request 54 (SEARCH, urgency 4, reported t=161, location 35): COMPLETED by robot 11 at t=181
+  Request 55 (SEARCH, urgency 3, reported t=161, location 49): COMPLETED by robot 10 at t=201
+  Request 56 (FIRE, urgency 3, reported t=163, location 37): COMPLETED by robot 4 at t=175
+  Request 57 (SUPPLY, urgency 5, reported t=164, location 43): COMPLETED by robot 6 at t=191
+  Request 58 (MEDICAL, urgency 4, reported t=164, location 20): COMPLETED by robot 1 at t=170
+  Request 59 (MEDICAL, urgency 1, reported t=167, location 28): COMPLETED by robot 1 at t=185
+  Request 60 (SEARCH, urgency 1, reported t=169, location 17): COMPLETED by robot 12 at t=213
