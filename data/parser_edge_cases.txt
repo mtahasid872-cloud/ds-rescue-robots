@@ -1,0 +1,80 @@
+# =====================================================================
+# AI Rescue Robots - Test File 2: Parser Edge Cases (valid, with warnings)
+# Purpose : Checks every general rule in Section 5.1 of the report.
+# Covers  : Windows (CRLF) line endings; comments and blank lines inside
+#           sections; extra spaces between tokens; PARAM keys in a
+#           different order; non-consecutive IDs; records not sorted by
+#           ID or time; three events at t = 15 separated by an earlier
+#           event (stable sort must keep their file order);
+#           SET_URGENCY with two arguments.
+# Expected: loads successfully with exactly 3 warnings:
+#           - request 55 reported at t = 60 >= max_steps (40)
+#           - event at t = 45 >= max_steps (40)
+#           - content after END is ignored
+#           Summary: 7 locations, 8 connections (1 blocked), 3 robots,
+#           5 requests, 8 events, max_steps 40.
+#           Event order after sorting: 8, 15 BLOCK, 15 SET_URGENCY,
+#           15 ROBOT_OFFLINE, 20, 25, 30, 45.
+# =====================================================================
+SCENARIO parser_edge_cases
+
+# Parameters deliberately in a different order
+PARAM recharge_per_step 4
+PARAM max_steps 40
+PARAM battery_per_work_step 1
+PARAM speed 1
+PARAM battery_per_cost_unit 1
+
+LOCATIONS 7
+# IDs are not consecutive and not in order
+60 Crossing JUNCTION
+10 Gate COMMAND
+
+# a blank line and a comment inside a section must not count as records
+40 Charger_1 CHARGING
+20 Clinic HOSPITAL
+70 Warehouse DEPOT
+30 Block_A   BUILDING
+50    Block_B BUILDING
+
+CONNECTIONS 8
+# <id> <a> <b> <cost> <status>
+505 10 60 2 OPEN
+501 60 20 3 OPEN
+503 60 30 4 OPEN
+# comment between records
+502 20 40 2 OPEN
+504 30 50 5 OPEN
+507 40 70 6 OPEN
+506 50 70 3 BLOCKED
+508  10  30  6  OPEN
+
+ROBOTS 3
+9 70 SUPPLY 80 60
+3 20 MEDICAL 60 60
+
+7 10 GENERAL 70 70
+
+REQUESTS 5
+# not sorted by time
+44 12 50 SUPPLY 2 3
+11   0 30 MEDICAL 4 2
+22 5 70 FIRE 3 2
+33 5 20 SEARCH 3 1
+# reported after max_steps -> warning, never released
+55 60 30 MEDICAL 1 2
+
+EVENTS 8
+# not sorted by time; three events share t = 15
+15 BLOCK 503
+8 STATION_DOWN 40
+15 SET_URGENCY 44 5
+20 UNBLOCK 506
+15 ROBOT_OFFLINE 3
+25 STATION_UP 40
+30 ROBOT_ONLINE 3
+# after max_steps -> warning, never applied
+45 UNBLOCK 503
+
+END
+EXTRA_TEXT this line comes after END and must only cause a warning
